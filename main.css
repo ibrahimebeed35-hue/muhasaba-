@@ -1510,3 +1510,46 @@ body {
 .mh-saadi-p {
   white-space: normal;
 }
+.mh-chall {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background: var(--mh-cream);
+  border: 1.5px solid var(--mh-ink);
+  border-radius: 14px;
+  padding: 12px 14px;
+  margin-bottom: 8px;
+}
+.mh-chall[data-st=done] {
+  border-color: var(--mh-green);
+  box-shadow: inset 0 0 0 1px var(--mh-green);
+}
+.mh-chall-g {
+  font-family: "Cairo", sans-serif;
+  font-size: 11px;
+  color: var(--ds-ink-2);
+}
+.mh-chall-t {
+  font-family:
+    "Aref Ruqaa",
+    "Cairo",
+    serif;
+  font-size: 20px;
+  color: var(--mh-ink);
+}
+.mh-chall-a {
+  margin: 0;
+  font-family: "Cairo", sans-serif;
+  font-size: 14px;
+  line-height: 1.9;
+  color: var(--mh-ink);
+}
+.mh-chall-l {
+  margin: 0;
+  font-family: "Cairo", sans-serif;
+  font-size: 12px;
+  line-height: 1.9;
+  color: var(--ds-ink-2);
+  border-top: 1px dashed var(--ds-hairline);
+  padding-top: 6px;
+}
