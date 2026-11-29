@@ -1,6 +1,6 @@
 {
-  "name": "محاسبتي — يومكِ مع الله",
-  "short_name": "محاسبتي",
+  "name": "شموسة",
+  "short_name": "شموسة",
   "description": "متابعة يومية هادئة للعبادات والمحاسبة الذاتية، تعمل دون إنترنت.",
   "lang": "ar",
   "dir": "rtl",
@@ -8,7 +8,7 @@
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#C7A87B",
+  "background_color": "#F3CDD4",
   "theme_color": "#C7A87B",
   "icons": [
     {

@@ -1502,3 +1502,11 @@ body {
   font-size: 20px;
   transform: rotate(-6deg);
 }
+.mh-saadi-range {
+  font-size: 12px;
+  color: #6b5030;
+  margin: 2px 0 6px;
+}
+.mh-saadi-p {
+  white-space: normal;
+}

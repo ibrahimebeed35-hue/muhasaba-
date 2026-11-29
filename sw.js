@@ -1,4 +1,4 @@
-const CACHE = 'muhasaba-v15';
+const CACHE = 'muhasaba-v16';
 const ASSETS = [
  "./",
  "./index.html",
@@ -7,6 +7,7 @@ const ASSETS = [
  "./manifest.json",
  "./icon-192.png",
  "./icon-512.png",
+ "./SFOJZ3KC.csv",
  "./ZCPUNR5S.jpg",
  "./V4AKSKLO.ttf",
  "./NGUTT33D.ttf",
