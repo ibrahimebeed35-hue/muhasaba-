@@ -14977,6 +14977,7 @@ Error generating stack: ` + i.message + `
     const [dmName] = useLocalState("mh-name.v1", "\u0634\u0645\u0633");
     const [dmTodos] = useLocalState("mh-todo.v1", {});
     const [dmScreen] = useLocalState("mh-screen.v1", {});
+    const [chmT] = useLocalState("mh-challenge.v1", {});
     const trackRef = (0, import_react.useRef)(track);
     trackRef.current = track;
     const [cheer, setCheer] = (0, import_react.useState)(null);
@@ -15014,6 +15015,25 @@ Error generating stack: ` + i.message + `
       ...dmMissedTodos.map((t) => ({ label: `\u0645\u0647\u0645\u0629: ${t.t}`, note: t.note }))
     ];
     const dmMissedCount = dmMissed.length;
+    const sendText = (() => {
+      const L = [`\u0646\u062A\u064A\u062C\u0629 \u064A\u0648\u0645\u064A\u060C ${fmtDay(viewD)}:`];
+      const pr2 = PRAYERS.map((p) => `${p.label}: ${day.st[p.id] === 1 ? pstat[key]?.[p.id] === "qd" ? "\u0642\u0636\u0627\u0621" : "\u062A\u0645\u0651\u062A" : day.st[p.id] === 2 ? "\u0641\u0627\u062A\u062A" : "\u0644\u0645 \u062A\u064F\u0639\u0644\u064E\u0651\u0645"}`);
+      L.push("\u0627\u0644\u0635\u0644\u0648\u0627\u062A: " + pr2.join("\u060C "));
+      L.push(`\u0627\u0644\u0623\u0639\u0645\u0627\u0644 \u0627\u0644\u0635\u0627\u0644\u062D\u0629: ${ar2(counts.done)}\u060C \u0648\u0645\u0627 \u0641\u0627\u062A\u0646\u064A: ${ar2(counts.missed)}\u060C \u0648\u0625\u0646\u062C\u0627\u0632 \u0627\u0644\u064A\u0648\u0645: ${score == null ? "\u0644\u0645 \u064A\u0628\u062F\u0623" : ar2(score) + "\u066A"}`);
+      L.push(`\u0627\u0644\u0627\u0633\u062A\u063A\u0641\u0627\u0631: ${ar2(day.istighfar)} \u0645\u0646 ${ar2(ISTIGHFAR_TARGET)}`);
+      L.push(`\u0648\u0631\u062F \u0627\u0644\u0642\u0631\u0622\u0646: ${day.st.quran === 1 ? "\u062A\u0645\u0651" : day.st.quran === 2 ? "\u0641\u0627\u062A" : "\u0644\u0645 \u064A\u064F\u0639\u0644\u064E\u0651\u0645"}\u060C \u0648\u0648\u0631\u062F \u0627\u0644\u062A\u0641\u0633\u064A\u0631: ${day.st.wird_tafsir === 1 ? "\u062A\u0645\u0651" : day.st.wird_tafsir === 2 ? "\u0641\u0627\u062A" : "\u0644\u0645 \u064A\u064F\u0639\u0644\u064E\u0651\u0645"}`);
+      if (selKey >= CH_EPOCH) {
+        const c = chmT[key]?.s;
+        L.push(`\u062A\u062D\u062F\u064A \u0627\u0644\u0642\u0644\u0628 (${CHALLENGES[chIndexFor(key)].t}): ${c === "done" ? "\u0623\u062A\u0645\u0645\u062A\u0647" : c === "part" ? "\u0623\u062A\u0645\u0645\u062A \u062C\u0632\u0621\u064B\u0627 \u0645\u0646\u0647" : c === "no" ? "\u0644\u0645 \u0623\u0633\u062A\u0637\u0639 \u0627\u0644\u064A\u0648\u0645" : "\u0644\u0645 \u0623\u0639\u0644\u0651\u0645\u0647"}`);
+        if (chmT[key]?.n) L.push(`\u062C\u0648\u0627\u0628\u064A \u0639\u0646 \u0633\u0624\u0627\u0644 \u0627\u0644\u062A\u062D\u062F\u064A: ${chmT[key].n}`);
+      }
+      const sc2 = dmScreen[key];
+      if (sc2 && sc2.total != null) L.push(`\u0648\u0642\u062A \u0627\u0644\u0634\u0627\u0634\u0629: ${ar2(sc2.total)} \u0633\u0627\u0639\u0629`);
+      const tdo = dmTodos[key] || [];
+      if (tdo.length) L.push(`\u0627\u0644\u0645\u0647\u0627\u0645: ${ar2(tdo.filter((t) => t.done).length)} \u0645\u0646 ${ar2(tdo.length)} \u062A\u0645\u0651\u062A`);
+      return L.join("\n");
+    })();
+    const sendHref = `https://wa.me/16508702892?text=${encodeURIComponent(sendText)}`;
     const dmCls = dmMissedCount === 0 && counts.done > 0 ? "great" : dmMissedCount >= 4 || counts.missed > 0 && counts.missed >= counts.done ? "weak" : "mixed";
     const dmIdx = Math.max(0, Math.round((Date.parse(key + "T00:00:00Z") - Date.parse(WIRD_EPOCH + "T00:00:00Z")) / 864e5));
     const dmGroups = [...new Set(dmMissedHabits.map((h) => h.group))];
@@ -15364,6 +15384,8 @@ Error generating stack: ` + i.message + `
           { label: "\u0625\u0646\u062C\u0627\u0632 \u0627\u0644\u064A\u0648\u0645", value: score == null ? "\u0644\u0645 \u064A\u0628\u062F\u0623 \u0628\u0639\u062F" : ar2(score) + "\u066A" }
         ] }),
         (j3.g || j3.h) && /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Callout, { title: "\u0645\u0646 \u0648\u0642\u0641\u062A\u0643\u0650 \u0627\u0644\u064A\u0648\u0645", tone: "note", children: [j3.g && `\u0645\u0645\u062A\u0646\u0629 \u0644\u0640: ${j3.g}`, j3.h && `\u062D\u0633\u0646\u0627\u062A\u0643\u0650: ${j3.h}`].filter(Boolean).join(" \u2014 ") }),
+        /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { style: { textAlign: "center", margin: "6px 0" }, children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { className: "file-button is-compact", "data-variant": "primary", id: "mh-send-day", href: sendHref, target: "_blank", rel: "noopener noreferrer", children: "\u0627\u0628\u0639\u062A \u0646\u062A\u064A\u062C\u0629 \u064A\u0648\u0645\u064A \u{1F4AC}" }) }),
+        /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Caption, { children: "\u0627\u0644\u0632\u0631 \u064A\u0641\u062A\u062D \u0648\u0627\u062A\u0633\u0627\u0628 \u0628\u0631\u0633\u0627\u0644\u0629 \u0645\u0643\u062A\u0648\u0628\u0629 \u062C\u0627\u0647\u0632\u0629 \u0628\u0646\u062A\u064A\u062C\u0629 \u064A\u0648\u0645\u0643\u0650 (\u0623\u0631\u0642\u0627\u0645 \u0648\u062D\u0627\u0644\u0627\u062A \u0641\u0642\u0637\u060C \u062F\u0648\u0646 \u0645\u0627 \u0643\u062A\u0628\u062A\u0650\u0647 \u0641\u064A \u0648\u0642\u0641\u0629 \u0622\u062E\u0631 \u0627\u0644\u064A\u0648\u0645)\u060C \u062A\u0631\u0627\u062C\u0639\u064A\u0646\u0647\u0627 \u0648\u062A\u0636\u063A\u0637\u064A\u0646 \u0625\u0631\u0633\u0627\u0644 \u0628\u0646\u0641\u0633\u0643\u0650. \u0644\u0627 \u064A\u064F\u0631\u0633\u0644 \u0634\u064A\u0621 \u062A\u0644\u0642\u0627\u0626\u064A\u064B\u0627." }),
         /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Caption, { children: "\u0645\u0647\u0645\u0627 \u0643\u0627\u0646 \u064A\u0648\u0645\u0643\u0650\u060C \u0628\u0627\u0628 \u0627\u0644\u0644\u0647 \u0645\u0641\u062A\u0648\u062D\u060C \u0648\u063A\u062F\u0643\u0650 \u0635\u0641\u062D\u0629 \u062C\u062F\u064A\u062F\u0629 \u0628\u064A\u0636\u0627\u0621 \u{1F33F}" })
       ] }),
       selKey === todayKey && nowD.getHours() >= 21 && rpPrompt.last !== key && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Group, { label: "\u062E\u062A\u0627\u0645 \u064A\u0648\u0645\u0643\u0650", heading: "\u062A\u0642\u0631\u064A\u0631 \u0627\u0644\u064A\u0648\u0645 \u062C\u0627\u0647\u0632 \u{1F319}", children: [
