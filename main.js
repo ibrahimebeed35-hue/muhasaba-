@@ -16594,6 +16594,10 @@ Error generating stack: ` + i.message + `
       e6[1].split("\n").filter((x) => x.trim()).map((x, i) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { className: "mh-dialog-body mh-saadi-p", children: x }, i))
     ] });
   }
+  var outsideClose = (cb2) => (e6) => {
+    const r = e6.currentTarget.getBoundingClientRect();
+    if (e6.clientX < r.left || e6.clientX > r.right || e6.clientY < r.top || e6.clientY > r.bottom) cb2();
+  };
   function TafsirSheet({ open, unit, done, note, ready, onFinish, onSaveNote, onClose }) {
     const ref = (0, import_react.useRef)(null);
     const bodyRef = (0, import_react.useRef)(null);
@@ -16609,7 +16613,7 @@ Error generating stack: ` + i.message + `
     const first = ayahs[0];
     const last = ayahs[ayahs.length - 1];
     let curS = -1;
-    return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("dialog", { ref, className: "mh-dialog mh-sheet", onClose, children: [
+    return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("dialog", { ref, className: "mh-dialog mh-sheet", onClose, onClick: outsideClose(onClose), children: [
       /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "mh-dialog-head", children: [
         /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("b", { children: [
           "\u0648\u0631\u062F \u0627\u0644\u062A\u0641\u0633\u064A\u0631: ",
@@ -16695,7 +16699,7 @@ Error generating stack: ` + i.message + `
     const entries = dlg.kind === "word" && dlg.word ? gharibEntries(dlg.surah, dlg.ayah, dlg.word) : [];
     const sEntry = dlg.kind === "word" && sd2.d ? saadiEntry(sd2.d, dlg.surah, dlg.ayah) : null;
     const glosses = dlg.kind === "word" && dlg.word && sEntry ? saadiGlosses(sEntry[1], dlg.word) : [];
-    return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("dialog", { ref, className: "mh-dialog", children: [
+    return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("dialog", { ref, className: "mh-dialog", onClick: outsideClose(onClose), children: [
       /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "mh-dialog-head", children: [
         /* @__PURE__ */ (0, import_jsx_runtime.jsx)("b", { children: dlg.kind === "ayah" ? `\u062A\u0641\u0633\u064A\u0631 \u0627\u0644\u0622\u064A\u0629 ${ar2(dlg.ayah)} \u0645\u0646 \u0633\u0648\u0631\u0629 ${surahName}` : `\u0645\u0639\u0646\u0649 \xAB${dlg.word}\xBB` }),
         /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", className: "mh-dialog-x", onClick: onClose, "aria-label": "\u0625\u063A\u0644\u0627\u0642", children: "\u2715" })
