@@ -1553,3 +1553,109 @@ body {
   border-top: 1px dashed var(--ds-hairline);
   padding-top: 6px;
 }
+.mh-imgx {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+  margin: 8px 0;
+}
+.mh-imgx-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  width: 100%;
+}
+.mh-imgx-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: center;
+  width: 100%;
+}
+.mh-imgx-item img {
+  width: 100%;
+  max-width: 420px;
+  border: 1.5px solid var(--mh-ink);
+  border-radius: 10px;
+}
+.mh-lock {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+.mh-lock-card {
+  max-width: 340px;
+  width: 100%;
+  text-align: center;
+  background: rgba(255, 251, 244, .82);
+  border: 2px solid #2b1c10;
+  border-radius: 18px;
+  padding: 28px 22px;
+}
+.mh-lock-title {
+  font-family: "Aref Ruqaa", serif;
+  font-size: 32px;
+  margin: 0 0 4px;
+  color: #2b1c10;
+}
+.mh-lock-sub {
+  color: #5C4023;
+  font-size: 15px;
+  margin: 0 0 18px;
+}
+.mh-lock-pin {
+  width: 180px;
+  text-align: center;
+  font-size: 26px;
+  letter-spacing: 10px;
+  padding: 10px 12px;
+  border: 2px solid #2b1c10;
+  border-radius: 12px;
+  background: #fffdf8;
+  color: #2b1c10;
+  font-family: inherit;
+}
+.mh-lock-err {
+  color: #8b2e2e;
+  font-size: 14px;
+  margin: 10px 0 0;
+}
+.mh-lock-note {
+  color: #5C4023;
+  font-size: 12.5px;
+  margin: 16px 0 0;
+  line-height: 1.9;
+}
+.mh-lock-btns {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 14px;
+  flex-wrap: wrap;
+}
+.mh-lockrow {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 6px 0;
+}
+.mh-pin-sm {
+  width: 130px;
+  text-align: center;
+  font-size: 18px;
+  letter-spacing: 6px;
+  padding: 8px 10px;
+  border: 2px solid #2b1c10;
+  border-radius: 10px;
+  background: #fffdf8;
+  color: #2b1c10;
+  font-family: inherit;
+}

@@ -8266,7 +8266,7 @@ ${String(e6)}`), new Response(r, { status: 500, headers: { "Content-Type": "text
         function a1(e6) {
           return e6 &= -e6, 1 < e6 ? 4 < e6 ? (e6 & 268435455) !== 0 ? 16 : 536870912 : 4 : 1;
         }
-        var i1, mh, o1, l1, s1, Pf = false, As = [], Bn = null, Vn = null, Wn = null, Qo = /* @__PURE__ */ new Map(), Zo = /* @__PURE__ */ new Map(), In = [], H6 = "mousedown mouseup touchcancel touchend touchstart auxclick dblclick pointercancel pointerdown pointerup dragend dragstart drop compositionend compositionstart keydown keypress keyup input textInput copy cut paste click change contextmenu reset submit".split(" ");
+        var i1, mh, o1, l1, s1, Pf = false, As = [], Bn = null, Vn = null, Wn = null, Qo = /* @__PURE__ */ new Map(), Zo = /* @__PURE__ */ new Map(), In = [], H62 = "mousedown mouseup touchcancel touchend touchstart auxclick dblclick pointercancel pointerdown pointerup dragend dragstart drop compositionend compositionstart keydown keypress keyup input textInput copy cut paste click change contextmenu reset submit".split(" ");
         function Og(e6, t) {
           switch (e6) {
             case "focusin":
@@ -8389,7 +8389,7 @@ ${String(e6)}`), new Response(r, { status: 500, headers: { "Content-Type": "text
             var a = _f(e6, t, r, n);
             if (a === null) rf(e6, t, n, uu, r), Og(e6, n);
             else if (U6(a, e6, t, r, n)) n.stopPropagation();
-            else if (Og(e6, n), t & 4 && -1 < H6.indexOf(e6)) {
+            else if (Og(e6, n), t & 4 && -1 < H62.indexOf(e6)) {
               for (; a !== null; ) {
                 var i = hl(a);
                 if (i !== null && i1(i), i = _f(e6, t, r, n), i === null && rf(e6, t, n, uu, r), i === a) break;
@@ -10744,7 +10744,7 @@ Error generating stack: ` + i.message + `
               return null;
           }
         }
-        var Ws = false, Et = false, Qk = typeof WeakSet == "function" ? WeakSet : Set, W = null;
+        var Ws = false, Et = false, Qk = typeof WeakSet == "function" ? WeakSet : Set, W10 = null;
         function Ei(e6, t) {
           var r = e6.ref;
           if (r !== null) if (typeof r == "function") try {
@@ -10793,9 +10793,9 @@ Error generating stack: ` + i.message + `
             }
             r = r || { start: 0, end: 0 };
           } else r = null;
-          for ($f = { focusedElem: e6, selectionRange: r }, su = false, W = t; W !== null; ) if (t = W, e6 = t.child, (t.subtreeFlags & 1028) !== 0 && e6 !== null) e6.return = t, W = e6;
-          else for (; W !== null; ) {
-            t = W;
+          for ($f = { focusedElem: e6, selectionRange: r }, su = false, W10 = t; W10 !== null; ) if (t = W10, e6 = t.child, (t.subtreeFlags & 1028) !== 0 && e6 !== null) e6.return = t, W10 = e6;
+          else for (; W10 !== null; ) {
+            t = W10;
             try {
               var v = t.alternate;
               if ((t.flags & 1024) !== 0) switch (t.tag) {
@@ -10825,10 +10825,10 @@ Error generating stack: ` + i.message + `
               He(t, t.return, b);
             }
             if (e6 = t.sibling, e6 !== null) {
-              e6.return = t.return, W = e6;
+              e6.return = t.return, W10 = e6;
               break;
             }
-            W = t.return;
+            W10 = t.return;
           }
           return v = Rv, Rv = false, v;
         }
@@ -11081,9 +11081,9 @@ Error generating stack: ` + i.message + `
               break;
             case 22:
               if (c = r !== null && r.memoizedState !== null, e6.mode & 1 ? (Et = (u = Et) || c, Cr(t, e6), Et = u) : Cr(t, e6), Ur(e6), n & 8192) {
-                if (u = e6.memoizedState !== null, (e6.stateNode.isHidden = u) && !c && (e6.mode & 1) !== 0) for (W = e6, c = e6.child; c !== null; ) {
-                  for (d = W = c; W !== null; ) {
-                    switch (f = W, p = f.child, f.tag) {
+                if (u = e6.memoizedState !== null, (e6.stateNode.isHidden = u) && !c && (e6.mode & 1) !== 0) for (W10 = e6, c = e6.child; c !== null; ) {
+                  for (d = W10 = c; W10 !== null; ) {
+                    switch (f = W10, p = f.child, f.tag) {
                       case 0:
                       case 11:
                       case 14:
@@ -11111,7 +11111,7 @@ Error generating stack: ` + i.message + `
                           continue;
                         }
                     }
-                    p !== null ? (p.return = f, W = p) : Nv(d);
+                    p !== null ? (p.return = f, W10 = p) : Nv(d);
                   }
                   c = c.sibling;
                 }
@@ -11190,28 +11190,28 @@ Error generating stack: ` + i.message + `
           t & 4096 && (e6.flags &= -4097);
         }
         function Jk(e6, t, r) {
-          W = e6, wy(e6, t, r);
+          W10 = e6, wy(e6, t, r);
         }
         function wy(e6, t, r) {
-          for (var n = (e6.mode & 1) !== 0; W !== null; ) {
-            var a = W, i = a.child;
+          for (var n = (e6.mode & 1) !== 0; W10 !== null; ) {
+            var a = W10, i = a.child;
             if (a.tag === 22 && n) {
               var o = a.memoizedState !== null || Ws;
               if (!o) {
                 var l = a.alternate, s = l !== null && l.memoizedState !== null || Et;
                 l = Ws;
                 var u = Et;
-                if (Ws = o, (Et = s) && !u) for (W = a; W !== null; ) o = W, s = o.child, o.tag === 22 && o.memoizedState !== null ? Lv(a) : s !== null ? (s.return = o, W = s) : Lv(a);
-                for (; i !== null; ) W = i, wy(i, t, r), i = i.sibling;
-                W = a, Ws = l, Et = u;
+                if (Ws = o, (Et = s) && !u) for (W10 = a; W10 !== null; ) o = W10, s = o.child, o.tag === 22 && o.memoizedState !== null ? Lv(a) : s !== null ? (s.return = o, W10 = s) : Lv(a);
+                for (; i !== null; ) W10 = i, wy(i, t, r), i = i.sibling;
+                W10 = a, Ws = l, Et = u;
               }
               Dv(e6, t, r);
-            } else (a.subtreeFlags & 8772) !== 0 && i !== null ? (i.return = a, W = i) : Dv(e6, t, r);
+            } else (a.subtreeFlags & 8772) !== 0 && i !== null ? (i.return = a, W10 = i) : Dv(e6, t, r);
           }
         }
         function Dv(e6) {
-          for (; W !== null; ) {
-            var t = W;
+          for (; W10 !== null; ) {
+            var t = W10;
             if ((t.flags & 8772) !== 0) {
               var r = t.alternate;
               try {
@@ -11295,34 +11295,34 @@ Error generating stack: ` + i.message + `
               }
             }
             if (t === e6) {
-              W = null;
+              W10 = null;
               break;
             }
             if (r = t.sibling, r !== null) {
-              r.return = t.return, W = r;
+              r.return = t.return, W10 = r;
               break;
             }
-            W = t.return;
+            W10 = t.return;
           }
         }
         function Nv(e6) {
-          for (; W !== null; ) {
-            var t = W;
+          for (; W10 !== null; ) {
+            var t = W10;
             if (t === e6) {
-              W = null;
+              W10 = null;
               break;
             }
             var r = t.sibling;
             if (r !== null) {
-              r.return = t.return, W = r;
+              r.return = t.return, W10 = r;
               break;
             }
-            W = t.return;
+            W10 = t.return;
           }
         }
         function Lv(e6) {
-          for (; W !== null; ) {
-            var t = W;
+          for (; W10 !== null; ) {
+            var t = W10;
             try {
               switch (t.tag) {
                 case 0:
@@ -11364,15 +11364,15 @@ Error generating stack: ` + i.message + `
               He(t, t.return, s);
             }
             if (t === e6) {
-              W = null;
+              W10 = null;
               break;
             }
             var l = t.sibling;
             if (l !== null) {
-              l.return = t.return, W = l;
+              l.return = t.return, W10 = l;
               break;
             }
-            W = t.return;
+            W10 = t.return;
           }
         }
         var eE = Math.ceil, ku = gn.ReactCurrentDispatcher, Ih = gn.ReactCurrentOwner, dr = gn.ReactCurrentBatchConfig, ve = 0, at = null, Xe = null, ht = 0, Qt = 0, Ri = ea(0), rt = 0, cl = null, Fa = 0, $u = 0, jh = 0, Yo = null, Vt = null, Hh = 0, zi = 1 / 0, ln = null, Eu = false, rh = null, Gn = null, Ys = false, Un = null, Ru = 0, qo = 0, nh = null, eu = -1, tu = 0;
@@ -11786,15 +11786,15 @@ Error generating stack: ` + i.message + `
               else {
                 if (e6 = Un, Un = null, Ru = 0, (ve & 6) !== 0) throw Error(O(331));
                 var a = ve;
-                for (ve |= 4, W = e6.current; W !== null; ) {
-                  var i = W, o = i.child;
-                  if ((W.flags & 16) !== 0) {
+                for (ve |= 4, W10 = e6.current; W10 !== null; ) {
+                  var i = W10, o = i.child;
+                  if ((W10.flags & 16) !== 0) {
                     var l = i.deletions;
                     if (l !== null) {
                       for (var s = 0; s < l.length; s++) {
                         var u = l[s];
-                        for (W = u; W !== null; ) {
-                          var c = W;
+                        for (W10 = u; W10 !== null; ) {
+                          var c = W10;
                           switch (c.tag) {
                             case 0:
                             case 11:
@@ -11802,19 +11802,19 @@ Error generating stack: ` + i.message + `
                               Wo(8, c, i);
                           }
                           var d = c.child;
-                          if (d !== null) d.return = c, W = d;
-                          else for (; W !== null; ) {
-                            c = W;
+                          if (d !== null) d.return = c, W10 = d;
+                          else for (; W10 !== null; ) {
+                            c = W10;
                             var f = c.sibling, p = c.return;
                             if (my(c), c === u) {
-                              W = null;
+                              W10 = null;
                               break;
                             }
                             if (f !== null) {
-                              f.return = p, W = f;
+                              f.return = p, W10 = f;
                               break;
                             }
-                            W = p;
+                            W10 = p;
                           }
                         }
                       }
@@ -11829,12 +11829,12 @@ Error generating stack: ` + i.message + `
                           } while (y !== null);
                         }
                       }
-                      W = i;
+                      W10 = i;
                     }
                   }
-                  if ((i.subtreeFlags & 2064) !== 0 && o !== null) o.return = i, W = o;
-                  else e: for (; W !== null; ) {
-                    if (i = W, (i.flags & 2048) !== 0) switch (i.tag) {
+                  if ((i.subtreeFlags & 2064) !== 0 && o !== null) o.return = i, W10 = o;
+                  else e: for (; W10 !== null; ) {
+                    if (i = W10, (i.flags & 2048) !== 0) switch (i.tag) {
                       case 0:
                       case 11:
                       case 15:
@@ -11842,19 +11842,19 @@ Error generating stack: ` + i.message + `
                     }
                     var m = i.sibling;
                     if (m !== null) {
-                      m.return = i.return, W = m;
+                      m.return = i.return, W10 = m;
                       break e;
                     }
-                    W = i.return;
+                    W10 = i.return;
                   }
                 }
                 var h = e6.current;
-                for (W = h; W !== null; ) {
-                  o = W;
+                for (W10 = h; W10 !== null; ) {
+                  o = W10;
                   var w = o.child;
-                  if ((o.subtreeFlags & 2064) !== 0 && w !== null) w.return = o, W = w;
-                  else e: for (o = h; W !== null; ) {
-                    if (l = W, (l.flags & 2048) !== 0) try {
+                  if ((o.subtreeFlags & 2064) !== 0 && w !== null) w.return = o, W10 = w;
+                  else e: for (o = h; W10 !== null; ) {
+                    if (l = W10, (l.flags & 2048) !== 0) try {
                       switch (l.tag) {
                         case 0:
                         case 11:
@@ -11865,15 +11865,15 @@ Error generating stack: ` + i.message + `
                       He(l, l.return, k);
                     }
                     if (l === o) {
-                      W = null;
+                      W10 = null;
                       break e;
                     }
                     var b = l.sibling;
                     if (b !== null) {
-                      b.return = l.return, W = b;
+                      b.return = l.return, W10 = b;
                       break e;
                     }
-                    W = l.return;
+                    W10 = l.return;
                   }
                 }
                 if (ve = a, ta(), Wr && typeof Wr.onPostCommitFiberRoot == "function") try {
@@ -14469,6 +14469,165 @@ Error generating stack: ` + i.message + `
   // src/photos/kraft.jpg
   var kraft_default = "./ZCPUNR5S.jpg";
 
+  // src/tafsirimg.ts
+  var W = 1080;
+  var H6 = 1500;
+  var PAD = 80;
+  var TOP = 200;
+  var BOT = 1380;
+  var AYAH_F = "46px 'Amiri Quran', 'Amiri', serif";
+  var TAF_F = "34px 'Cairo', sans-serif";
+  var HEAD_F = "700 40px 'Aref Ruqaa', 'Cairo', serif";
+  var SMALL_F = "26px 'Cairo', sans-serif";
+  async function renderTafsirImages(title, sub, blocks) {
+    try {
+      await Promise.all([AYAH_F, TAF_F, HEAD_F, SMALL_F].map((f) => document.fonts.load(f, "\u0627\u0628")));
+    } catch {
+    }
+    const mk = () => {
+      const c = document.createElement("canvas");
+      c.width = W;
+      c.height = H6;
+      return c;
+    };
+    const pages = [];
+    let cv = mk();
+    let ctx = cv.getContext("2d");
+    let y = TOP;
+    const base = () => {
+      ctx.direction = "rtl";
+      ctx.textAlign = "right";
+      ctx.textBaseline = "alphabetic";
+    };
+    const frame = () => {
+      ctx.fillStyle = "#C7A87B";
+      ctx.fillRect(0, 0, W, H6);
+      ctx.strokeStyle = "#2b1c10";
+      ctx.lineWidth = 4;
+      ctx.strokeRect(30, 30, W - 60, H6 - 60);
+      base();
+      ctx.fillStyle = "#2b1c10";
+      ctx.font = HEAD_F;
+      ctx.fillText(title, W - PAD, 100);
+      ctx.fillStyle = "#5C4023";
+      ctx.font = SMALL_F;
+      ctx.fillText(sub, W - PAD, 148);
+      ctx.fillStyle = "#2b1c10";
+      ctx.fillRect(PAD, 168, W - 2 * PAD, 2);
+      y = TOP;
+    };
+    frame();
+    const newPage = () => {
+      pages.push(cv);
+      cv = mk();
+      ctx = cv.getContext("2d");
+      frame();
+    };
+    const wrap = (text, font, maxW) => {
+      ctx.font = font;
+      const out = [];
+      let line = "";
+      for (const w of text.split(/\s+/).filter(Boolean)) {
+        const test = line ? line + " " + w : w;
+        if (ctx.measureText(test).width > maxW && line) {
+          out.push(line);
+          line = w;
+        } else line = test;
+      }
+      if (line) out.push(line);
+      return out;
+    };
+    for (const b of blocks) {
+      const font = b.k === "ayah" ? AYAH_F : b.k === "surah" ? HEAD_F : b.k === "range" ? SMALL_F : TAF_F;
+      const lh = b.k === "ayah" ? 86 : b.k === "surah" ? 80 : b.k === "range" ? 44 : 60;
+      const lines = wrap(b.t, font, W - 2 * PAD);
+      const gapAfter = b.k === "ayah" ? 14 : b.k === "tafsir" ? 26 : 10;
+      if (b.k === "surah" && y > BOT - 300) newPage();
+      for (const l of lines) {
+        if (y + lh > BOT) newPage();
+        base();
+        ctx.font = font;
+        ctx.fillStyle = b.k === "range" ? "#5C4023" : "#2b1c10";
+        if (b.k === "surah") {
+          ctx.textAlign = "center";
+          ctx.fillText(l, W / 2, y + lh * 0.7);
+        } else ctx.fillText(l, W - PAD, y + lh * 0.7);
+        y += lh;
+      }
+      y += gapAfter;
+    }
+    pages.push(cv);
+    const n = pages.length;
+    const blobs = [];
+    for (let i = 0; i < n; i++) {
+      const c = pages[i];
+      const g = c.getContext("2d");
+      g.direction = "rtl";
+      g.textAlign = "center";
+      g.fillStyle = "#5C4023";
+      g.font = SMALL_F;
+      const arN = (x) => String(x).replace(/[0-9]/g, (d) => "\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669"[+d]);
+      g.fillText(`\u0635\u0641\u062D\u0629 ${arN(i + 1)} \u0645\u0646 ${arN(n)}  \u2022  \u062A\u0641\u0633\u064A\u0631 \u0627\u0644\u0633\u0639\u062F\u064A`, W / 2, H6 - 55);
+      blobs.push(await new Promise((res, rej) => c.toBlob((b) => b ? res(b) : rej(new Error("toBlob")), "image/png")));
+    }
+    return blobs;
+  }
+
+  // src/lock.ts
+  var te2 = new TextEncoder();
+  var b64 = (buf) => {
+    const u = buf instanceof Uint8Array ? buf : new Uint8Array(buf);
+    let s = "";
+    for (let i = 0; i < u.length; i++) s += String.fromCharCode(u[i]);
+    return btoa(s);
+  };
+  var unb64 = (s) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
+  var b64url = (buf) => b64(buf).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+  var unb64url = (s) => unb64(s.replace(/-/g, "+").replace(/_/g, "/"));
+  async function hashPin(salt, pin) {
+    const d = await crypto.subtle.digest("SHA-256", te2.encode(`${salt}:${pin}`));
+    return b64(d);
+  }
+  var validPin = (p) => /^[0-9]{4,6}$/.test(p);
+  async function makeLock(pin) {
+    const salt = b64(crypto.getRandomValues(new Uint8Array(16)));
+    return { salt, hash: await hashPin(salt, pin), cred: null };
+  }
+  async function checkPin(lock, pin) {
+    return await hashPin(lock.salt, pin) === lock.hash;
+  }
+  function fingerprintAvailable() {
+    return typeof window !== "undefined" && "PublicKeyCredential" in window && !!navigator.credentials;
+  }
+  async function registerFingerprint() {
+    const cred = await navigator.credentials.create({
+      publicKey: {
+        challenge: crypto.getRandomValues(new Uint8Array(32)),
+        rp: { name: "\u0645\u062D\u0627\u0633\u0628\u0629" },
+        user: { id: crypto.getRandomValues(new Uint8Array(16)), name: "shams-muhasaba", displayName: "\u0634\u0645\u0633" },
+        pubKeyCredParams: [{ type: "public-key", alg: -7 }, { type: "public-key", alg: -257 }],
+        authenticatorSelection: { authenticatorAttachment: "platform", userVerification: "required" },
+        timeout: 6e4
+      }
+    });
+    return cred ? b64url(cred.rawId) : null;
+  }
+  async function verifyFingerprint(credId) {
+    try {
+      const a = await navigator.credentials.get({
+        publicKey: {
+          challenge: crypto.getRandomValues(new Uint8Array(32)),
+          allowCredentials: [{ type: "public-key", id: unb64url(credId) }],
+          userVerification: "required",
+          timeout: 6e4
+        }
+      });
+      return !!a;
+    } catch {
+      return false;
+    }
+  }
+
   // src/challenges.ts
   var CHALLENGES = [
     // ---- معرفة القلب ----
@@ -15400,6 +15559,7 @@ Error generating stack: ` + i.message + `
       ] }),
       /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Reminders, {}),
       /* @__PURE__ */ (0, import_jsx_runtime.jsx)(OfflineBackup, {}),
+      /* @__PURE__ */ (0, import_jsx_runtime.jsx)(LockSettings, {}),
       /* @__PURE__ */ (0, import_jsx_runtime.jsx)(DhikrSheet, { setKey: sheet, taps: sheet ? todayAdhkar[sheet] || [] : [], onTap: (i) => sheet && adhkarTap(sheet, i), onClose: () => setSheet(null) }),
       /* @__PURE__ */ (0, import_jsx_runtime.jsx)(MutlaqSheet, { open: mutlaqOpen, counts: todayMutlaq, onBump: mutlaqBump, onReset: mutlaqReset, onClose: () => setMutlaqOpen(false) }),
       /* @__PURE__ */ (0, import_jsx_runtime.jsx)(FreeWirdSheet, { open: freeOpen, savedCount: freeWird[key] ?? null, ready: freeWirdSaved.ready, onSave: saveFreeWird, onClose: () => setFreeOpen(false) }),
@@ -16616,7 +16776,59 @@ Error generating stack: ` + i.message + `
       e6[1].split("\n").filter((x) => x.trim()).map((x, i) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { className: "mh-dialog-body mh-saadi-p", children: x }, i))
     ] });
   }
+  function ImgExport({ title, sub, make, name }) {
+    const [imgs, setImgs] = (0, import_react.useState)(null);
+    const [busy, setBusy] = (0, import_react.useState)(false);
+    const [err, setErr] = (0, import_react.useState)("");
+    (0, import_react.useEffect)(() => () => {
+      imgs?.forEach((i) => URL.revokeObjectURL(i.url));
+    }, [imgs]);
+    const go2 = async () => {
+      setBusy(true);
+      setErr("");
+      try {
+        const blobs = await renderTafsirImages(title, sub, make());
+        setImgs(blobs.map((b) => ({ blob: b, url: URL.createObjectURL(b) })));
+      } catch {
+        setErr("\u062A\u0639\u0630\u0651\u0631 \u0625\u0646\u0634\u0627\u0621 \u0627\u0644\u0635\u0648\u0631\u060C \u062D\u0627\u0648\u0644\u064A \u0645\u0631\u0629 \u0623\u062E\u0631\u0649 \u{1F33F}");
+      }
+      setBusy(false);
+    };
+    const share = async () => {
+      if (!imgs) return;
+      const files = imgs.map((i, k) => new File([i.blob], `${name}-${k + 1}.png`, { type: "image/png" }));
+      const nav2 = navigator;
+      try {
+        if (nav2.canShare && nav2.canShare({ files })) await nav2.share({ files, title });
+        else setErr("\u0627\u0644\u0645\u0634\u0627\u0631\u0643\u0629 \u063A\u064A\u0631 \u0645\u062A\u0627\u062D\u0629 \u0647\u0646\u0627\u060C \u0627\u0633\u062A\u062E\u062F\u0645\u064A \xAB\u062A\u0646\u0632\u064A\u0644\xBB \u062A\u062D\u062A \u0643\u0644 \u0635\u0648\u0631\u0629 \u{1F33F}");
+      } catch {
+      }
+    };
+    return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "mh-imgx", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", className: "file-button is-compact", "data-variant": "secondary", id: "mh-img-make", disabled: busy, onClick: go2, children: busy ? "\u062C\u0627\u0631\u064D \u0625\u0646\u0634\u0627\u0621 \u0627\u0644\u0635\u0648\u0631\u2026" : "\u0627\u0644\u062A\u0641\u0633\u064A\u0631 \u0643\u0635\u0648\u0631 \u{1F5BC}\uFE0F" }),
+      err && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { className: "mh-note", role: "status", children: err }),
+      imgs && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "mh-imgx-list", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", { className: "mh-report-p", children: [
+          "\u062A\u0645\u0651 \u0625\u0646\u0634\u0627\u0621 ",
+          ar2(imgs.length),
+          " ",
+          imgs.length <= 2 ? "\u0635\u0648\u0631\u0629" : "\u0635\u0648\u0631",
+          ". \u0627\u0636\u063A\u0637\u064A \u0645\u0637\u0648\u0644\u064B\u0627 \u0639\u0644\u0649 \u0627\u0644\u0635\u0648\u0631\u0629 \u0644\u062D\u0641\u0638\u0647\u0627\u060C \u0623\u0648 \u0627\u0633\u062A\u062E\u062F\u0645\u064A \u0627\u0644\u0623\u0632\u0631\u0627\u0631."
+        ] }),
+        /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", className: "file-button is-compact", "data-variant": "primary", onClick: share, children: "\u0645\u0634\u0627\u0631\u0643\u0629 \u0627\u0644\u0635\u0648\u0631 \u{1F4E4}" }),
+        imgs.map((i, k) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "mh-imgx-item", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", { src: i.url, alt: `\u0635\u0641\u062D\u0629 ${ar2(k + 1)} \u0645\u0646 \u0627\u0644\u062A\u0641\u0633\u064A\u0631` }),
+          /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("a", { className: "file-button is-compact", "data-variant": "secondary", href: i.url, download: `${name}-${k + 1}.png`, children: [
+            "\u062A\u0646\u0632\u064A\u0644 \u0627\u0644\u0635\u0648\u0631\u0629 ",
+            ar2(k + 1),
+            " \u2B07\uFE0F"
+          ] })
+        ] }, k))
+      ] })
+    ] });
+  }
   var outsideClose = (cb2) => (e6) => {
+    if (e6.target !== e6.currentTarget) return;
     const r = e6.currentTarget.getBoundingClientRect();
     if (e6.clientX < r.left || e6.clientX > r.right || e6.clientY < r.top || e6.clientY > r.bottom) cb2();
   };
@@ -16688,6 +16900,27 @@ Error generating stack: ` + i.message + `
           /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "mh-habit-actions", style: { justifyContent: "center", marginTop: "8px" }, children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", className: "file-button is-compact", "data-variant": "primary", disabled: !ready || !draft.trim(), onClick: () => onSaveNote(draft.trim()), children: "\u0627\u062D\u0641\u0638\u064A" }) })
         ] })
       ] }),
+      /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ImgExport, { title: `\u0648\u0631\u062F \u0627\u0644\u062A\u0641\u0633\u064A\u0631: ${tafsirUnitLabel(unit)}`, sub: `\u0645\u0646 \u0633\u0648\u0631\u0629 ${QURAN.surahs[first.s - 1].name} \u0622\u064A\u0629 ${ar2(first.a)} \u0625\u0644\u0649 \u0633\u0648\u0631\u0629 ${QURAN.surahs[last.s - 1].name} \u0622\u064A\u0629 ${ar2(last.a)}`, name: `tafsir-${unit + 1}`, make: () => {
+        const out = [];
+        let cs2 = -1;
+        ayahs.forEach(({ s, a }, ai2) => {
+          if (s !== cs2) {
+            cs2 = s;
+            out.push({ k: "surah", t: `\uFD3F \u0633\u0648\u0631\u0629 ${QURAN.surahs[s - 1].name} \uFD3E` });
+          }
+          out.push({ k: "ayah", t: `${QURAN.surahs[s - 1].a[a - 1]} \uFD3F${ar2(a)}\uFD3E` });
+          const ei2 = sd2.d ? sd2.d.m[s - 1][a - 1] : -1;
+          const prev = ai2 > 0 ? ayahs[ai2 - 1] : null;
+          if (sd2.d && !(prev && prev.s === s && sd2.d.m[prev.s - 1][prev.a - 1] === ei2)) {
+            const e6 = saadiEntry(sd2.d, s, a);
+            if (e6) {
+              if (e6[0] && e6[0].includes("-")) out.push({ k: "range", t: `\u062A\u0641\u0633\u064A\u0631 \u0627\u0644\u0622\u064A\u0627\u062A ${e6[0]} \u0645\u0639\u064B\u0627` });
+              e6[1].split("\n").filter((x) => x.trim()).forEach((x) => out.push({ k: "tafsir", t: x.trim() }));
+            }
+          }
+        });
+        return out;
+      } }),
       /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Caption, { children: "\u0627\u0644\u0646\u0635 \u0645\u0646 \u0645\u0635\u062D\u0641 Tanzil \u0627\u0644\u0639\u062B\u0645\u0627\u0646\u064A\u060C \u0648\u062A\u0641\u0633\u064A\u0631 \u0627\u0644\u0633\u0639\u062F\u064A \xAB\u062A\u064A\u0633\u064A\u0631 \u0627\u0644\u0643\u0631\u064A\u0645 \u0627\u0644\u0631\u062D\u0645\u0646\xBB \u0639\u0628\u0631 \u0627\u0644\u0645\u0648\u0633\u0648\u0639\u0629 \u0627\u0644\u0642\u0631\u0622\u0646\u064A\u0629 quranpedia.net (\u0648\u062A\u0643\u0645\u0644\u062A\u0647 \u0645\u0646 quran.com). \u062D\u062F\u0648\u062F \u0627\u0644\u0635\u0641\u062D\u0627\u062A \u0645\u0646 \u0645\u0635\u062D\u0641 \u0627\u0644\u0645\u062F\u064A\u0646\u0629." })
     ] });
   }
@@ -16728,6 +16961,15 @@ Error generating stack: ` + i.message + `
       ] }),
       dlg.kind === "ayah" ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(import_jsx_runtime.Fragment, { children: [
         /* @__PURE__ */ (0, import_jsx_runtime.jsx)(SaadiText, { d: sd2.d, err: sd2.err, s: dlg.surah, a: dlg.ayah, withRange: true }),
+        sd2.d && /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ImgExport, { title: `\u062A\u0641\u0633\u064A\u0631 \u0627\u0644\u0622\u064A\u0629 ${ar2(dlg.ayah)} \u0645\u0646 \u0633\u0648\u0631\u0629 ${surahName}`, sub: "\u062A\u0641\u0633\u064A\u0631 \u0627\u0644\u0633\u0639\u062F\u064A", name: `tafsir-${dlg.surah}-${dlg.ayah}`, make: () => {
+          const out = [{ k: "ayah", t: `${QURAN.surahs[dlg.surah - 1].a[dlg.ayah - 1]} \uFD3F${ar2(dlg.ayah)}\uFD3E` }];
+          const e6 = saadiEntry(sd2.d, dlg.surah, dlg.ayah);
+          if (e6) {
+            if (e6[0] && e6[0].includes("-")) out.push({ k: "range", t: `\u062A\u0641\u0633\u064A\u0631 \u0627\u0644\u0622\u064A\u0627\u062A ${e6[0]} \u0645\u0639\u064B\u0627` });
+            e6[1].split("\n").filter((x) => x.trim()).forEach((x) => out.push({ k: "tafsir", t: x.trim() }));
+          }
+          return out;
+        } }),
         /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Caption, { children: "\u062A\u0641\u0633\u064A\u0631 \u0627\u0644\u0633\u0639\u062F\u064A \xAB\u062A\u064A\u0633\u064A\u0631 \u0627\u0644\u0643\u0631\u064A\u0645 \u0627\u0644\u0631\u062D\u0645\u0646\xBB\u060C \u0639\u0628\u0631 \u0627\u0644\u0645\u0648\u0633\u0648\u0639\u0629 \u0627\u0644\u0642\u0631\u0622\u0646\u064A\u0629 quranpedia.net." })
       ] }) : /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(import_jsx_runtime.Fragment, { children: [
         entries.map((e6, i) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", { className: "mh-dialog-body", children: [
@@ -17439,6 +17681,127 @@ Error generating stack: ` + i.message + `
       ] })
     ] });
   }
+  function LockScreen({ lock, onOpen }) {
+    const [pin, setPin] = (0, import_react.useState)("");
+    const [err, setErr] = (0, import_react.useState)("");
+    const [busyF, setBusyF] = (0, import_react.useState)(false);
+    const tryFinger = async () => {
+      if (!lock.cred || busyF) return;
+      setBusyF(true);
+      setErr("");
+      const ok = await verifyFingerprint(lock.cred);
+      setBusyF(false);
+      if (ok) onOpen();
+    };
+    (0, import_react.useEffect)(() => {
+      if (lock.cred) {
+        tryFinger();
+      }
+    }, []);
+    const tryPin = async () => {
+      setErr("");
+      const ok = await checkPin(lock, pin).catch(() => false);
+      if (ok) onOpen();
+      else {
+        setErr("\u0627\u0644\u0631\u0645\u0632 \u063A\u064A\u0631 \u0635\u062D\u064A\u062D \u064A\u0627 \u0634\u0645\u0633\u060C \u062D\u0627\u0648\u0644\u064A \u0645\u0631\u0629 \u062B\u0627\u0646\u064A\u0629 \u{1F90D}");
+        setPin("");
+      }
+    };
+    return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "mh-lock", dir: "rtl", style: { backgroundColor: "#C7A87B", backgroundImage: `url(${kraft_default})`, backgroundSize: "320px" }, children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "mh-lock-card", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime.jsx)("h1", { className: "mh-lock-title", children: "\u0645\u062D\u0627\u0633\u0628\u0629" }),
+      /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { className: "mh-lock-sub", children: "\u0627\u0644\u062A\u0637\u0628\u064A\u0642 \u0645\u0642\u0641\u0644 \u{1F512}" }),
+      /* @__PURE__ */ (0, import_jsx_runtime.jsx)(
+        "input",
+        {
+          className: "mh-lock-pin",
+          id: "mh-lock-pin",
+          type: "password",
+          inputMode: "numeric",
+          autoComplete: "off",
+          placeholder: "\u2022\u2022\u2022\u2022",
+          value: pin,
+          onChange: (e6) => setPin(e6.target.value.replace(/[^0-9]/g, "").slice(0, 6)),
+          onKeyDown: (e6) => {
+            if (e6.key === "Enter") tryPin();
+          },
+          "aria-label": "\u0631\u0645\u0632 \u0627\u0644\u0642\u0641\u0644"
+        }
+      ),
+      err && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { className: "mh-lock-err", role: "alert", children: err }),
+      /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "mh-lock-btns", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", className: "file-button is-compact", "data-variant": "primary", id: "mh-unlock", onClick: tryPin, disabled: pin.length < 4, children: "\u0627\u0641\u062A\u062D\u064A \u{1F513}" }),
+        lock.cred && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", className: "file-button is-compact", "data-variant": "secondary", id: "mh-finger", onClick: tryFinger, disabled: busyF, children: "\u0627\u0644\u0628\u0635\u0645\u0629 \u{1F446}" })
+      ] }),
+      /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { className: "mh-lock-note", children: "\u0646\u0633\u064A\u062A\u0650 \u0627\u0644\u0631\u0645\u0632\u061F \u0644\u0627 \u064A\u0645\u0643\u0646 \u0627\u0633\u062A\u0631\u062C\u0627\u0639\u0647: \u0627\u0645\u0633\u062D\u064A \u0628\u064A\u0627\u0646\u0627\u062A \u0627\u0644\u062A\u0637\u0628\u064A\u0642 \u0645\u0646 \u0625\u0639\u062F\u0627\u062F\u0627\u062A \u0627\u0644\u0647\u0627\u062A\u0641 \u0648\u0633\u064A\u0641\u062A\u062D \u0645\u0646 \u062C\u062F\u064A\u062F\u060C \u062B\u0645 \u0627\u0633\u062A\u0631\u062C\u0639\u064A \u0646\u0633\u062E\u062A\u0643\u0650 \u0627\u0644\u0627\u062D\u062A\u064A\u0627\u0637\u064A\u0629 \u0645\u0646 \u0635\u0641\u062D\u0629 \u0627\u0644\u062A\u0642\u0627\u0631\u064A\u0631." })
+    ] }) });
+  }
+  function LockSettings() {
+    const [lock, setLock, sv] = useLocalState("mh-lock.v1", null);
+    const [p1, setP1] = (0, import_react.useState)("");
+    const [p22, setP2] = (0, import_react.useState)("");
+    const [msg, setMsg] = (0, import_react.useState)("");
+    const [confirmOff, setConfirmOff] = (0, import_react.useState)(false);
+    const canFinger = fingerprintAvailable();
+    const save = (v, m) => {
+      if (!sv.ready) return;
+      setLock(v);
+      setMsg(m);
+      setP1("");
+      setP2("");
+      setConfirmOff(false);
+    };
+    const pinOk = () => {
+      if (!validPin(p1)) {
+        setMsg("\u0627\u0644\u0631\u0645\u0632 \u0645\u0646 \u0664 \u0625\u0644\u0649 \u0666 \u0623\u0631\u0642\u0627\u0645");
+        return false;
+      }
+      if (p1 !== p22) {
+        setMsg("\u0627\u0644\u0631\u0645\u0632\u0627\u0646 \u063A\u064A\u0631 \u0645\u062A\u0637\u0627\u0628\u0642\u064A\u0646");
+        return false;
+      }
+      return true;
+    };
+    const enable = async () => {
+      if (pinOk()) save(await makeLock(p1), "\u062A\u0645 \u0642\u0641\u0644 \u0627\u0644\u062A\u0637\u0628\u064A\u0642 \u{1F512}");
+    };
+    const change = async () => {
+      if (pinOk()) save({ ...await makeLock(p1), cred: lock ? lock.cred : null }, "\u062A\u0645 \u062A\u063A\u064A\u064A\u0631 \u0627\u0644\u0631\u0645\u0632 \u{1F512}");
+    };
+    const addFinger = async () => {
+      try {
+        const cred = await registerFingerprint();
+        if (cred && lock) save({ ...lock, cred }, "\u0627\u0644\u0628\u0635\u0645\u0629 \u062C\u0627\u0647\u0632\u0629 \u{1F446}");
+        else setMsg("\u0644\u0645 \u062A\u0643\u062A\u0645\u0644 \u0627\u0644\u0628\u0635\u0645\u0629\u060C \u062C\u0631\u0651\u0628\u064A \u0645\u0631\u0629 \u062B\u0627\u0646\u064A\u0629");
+      } catch {
+        setMsg("\u0644\u0645 \u062A\u0643\u062A\u0645\u0644 \u0627\u0644\u0628\u0635\u0645\u0629\u060C \u062C\u0631\u0651\u0628\u064A \u0645\u0631\u0629 \u062B\u0627\u0646\u064A\u0629");
+      }
+    };
+    const pinInputs = /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(import_jsx_runtime.Fragment, { children: [
+      /* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", { className: "mh-pin-sm", id: "mh-pin1", type: "password", inputMode: "numeric", autoComplete: "off", placeholder: "\u0627\u0644\u0631\u0645\u0632", value: p1, onChange: (e6) => setP1(e6.target.value.replace(/[^0-9]/g, "").slice(0, 6)), "aria-label": "\u0627\u0644\u0631\u0645\u0632" }),
+      /* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", { className: "mh-pin-sm", id: "mh-pin2", type: "password", inputMode: "numeric", autoComplete: "off", placeholder: "\u062A\u0623\u0643\u064A\u062F \u0627\u0644\u0631\u0645\u0632", value: p22, onChange: (e6) => setP2(e6.target.value.replace(/[^0-9]/g, "").slice(0, 6)), "aria-label": "\u062A\u0623\u0643\u064A\u062F \u0627\u0644\u0631\u0645\u0632" })
+    ] });
+    return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Group, { label: "\u062E\u0635\u0648\u0635\u064A\u062A\u0643\u0650", heading: "\u0642\u0641\u0644 \u0627\u0644\u062A\u0637\u0628\u064A\u0642 \u{1F512}", children: [
+      !lock ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(import_jsx_runtime.Fragment, { children: [
+        /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Paragraph, { children: "\u0636\u0639\u064A \u0631\u0645\u0632\u064B\u0627 \u0645\u0646 \u0664 \u0625\u0644\u0649 \u0666 \u0623\u0631\u0642\u0627\u0645 \u064A\u064F\u0637\u0644\u0628 \u0639\u0646\u062F \u0641\u062A\u062D \u0627\u0644\u062A\u0637\u0628\u064A\u0642\u060C \u0648\u0628\u0639\u062F\u0647 \u064A\u0645\u0643\u0646\u0643\u0650 \u062A\u0641\u0639\u064A\u0644 \u0627\u0644\u0628\u0635\u0645\u0629 \u0625\u0646 \u0643\u0627\u0646 \u0647\u0627\u062A\u0641\u0643\u0650 \u064A\u062F\u0639\u0645\u0647\u0627." }),
+        /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "mh-lockrow", children: pinInputs }),
+        /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "mh-note-actions", children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", className: "file-button is-compact", "data-variant": "primary", id: "mh-lock-enable", onClick: enable, children: "\u0641\u0639\u0651\u0644\u064A \u0627\u0644\u0642\u0641\u0644" }) })
+      ] }) : /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(import_jsx_runtime.Fragment, { children: [
+        /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Paragraph, { children: [
+          "\u0627\u0644\u0642\u0641\u0644 \u0645\u0641\u0639\u0651\u0644",
+          lock.cred ? " \u0645\u0639 \u0627\u0644\u0628\u0635\u0645\u0629" : "",
+          ". \u064A\u064F\u0637\u0644\u0628 \u0643\u0644\u0645\u0627 \u0641\u062A\u062D\u062A\u0650 \u0627\u0644\u062A\u0637\u0628\u064A\u0642 \u0623\u0648 \u0639\u062F\u062A\u0650 \u0625\u0644\u064A\u0647 \u0645\u0646 \u062A\u0637\u0628\u064A\u0642 \u0622\u062E\u0631."
+        ] }),
+        /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "mh-lockrow", children: pinInputs }),
+        /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "mh-note-actions", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", className: "file-button is-compact", "data-variant": "primary", id: "mh-lock-change", onClick: change, children: "\u063A\u064A\u0651\u0631\u064A \u0627\u0644\u0631\u0645\u0632" }),
+          lock.cred ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", className: "file-button is-compact", "data-variant": "secondary", id: "mh-finger-off", onClick: () => save({ ...lock, cred: null }, "\u0623\u064F\u0648\u0642\u0641\u062A \u0627\u0644\u0628\u0635\u0645\u0629"), children: "\u0623\u0648\u0642\u0641\u064A \u0627\u0644\u0628\u0635\u0645\u0629" }) : canFinger && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", className: "file-button is-compact", "data-variant": "secondary", id: "mh-finger-on", onClick: addFinger, children: "\u0641\u0639\u0651\u0644\u064A \u0627\u0644\u0628\u0635\u0645\u0629 \u{1F446}" }),
+          !confirmOff ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", className: "file-button is-compact", "data-variant": "secondary", id: "mh-lock-off", onClick: () => setConfirmOff(true), children: "\u0623\u0648\u0642\u0641\u064A \u0627\u0644\u0642\u0641\u0644" }) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { type: "button", className: "file-button is-compact", "data-variant": "secondary", id: "mh-lock-off2", onClick: () => save(null, "\u0623\u064F\u0648\u0642\u0641 \u0627\u0644\u0642\u0641\u0644"), children: "\u0645\u062A\u0623\u0643\u062F\u0629\u060C \u0623\u0648\u0642\u0641\u064A\u0647" })
+        ] })
+      ] }),
+      msg && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { className: "mh-note", role: "status", children: msg }),
+      /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Caption, { children: "\u0627\u0644\u0642\u0641\u0644 \u064A\u062D\u0645\u064A \u0646\u0638\u0631\u0627\u062A \u0627\u0644\u0641\u0636\u0648\u0644 \u0639\u0644\u0649 \u0647\u0627\u062A\u0641\u0643\u0650\u060C \u0648\u0647\u0648 \u0644\u064A\u0633 \u062A\u0634\u0641\u064A\u0631\u064B\u0627. \u0644\u0648 \u0646\u0633\u064A\u062A\u0650 \u0627\u0644\u0631\u0645\u0632 \u0644\u0627 \u064A\u0645\u0643\u0646 \u0627\u0633\u062A\u0631\u062C\u0627\u0639\u0647 \u0648\u0633\u062A\u062D\u062A\u0627\u062C\u064A\u0646 \u0645\u0633\u062D \u0628\u064A\u0627\u0646\u0627\u062A \u0627\u0644\u062A\u0637\u0628\u064A\u0642\u060C \u0641\u0627\u062D\u062A\u0641\u0638\u064A \u0628\u0646\u0633\u062E\u0629 \u0627\u062D\u062A\u064A\u0627\u0637\u064A\u0629 \u0645\u0646 \u0635\u0641\u062D\u0629 \u0627\u0644\u062A\u0642\u0627\u0631\u064A\u0631 \u0628\u0627\u0646\u062A\u0638\u0627\u0645." })
+    ] });
+  }
   var SECTIONS = [
     { to: "/", end: true, ic: "\u2600\uFE0F", t: "\u0627\u0644\u064A\u0648\u0645" },
     { to: "/stats", end: false, ic: "\u{1F4CA}", t: "\u0627\u0644\u0645\u062A\u0627\u0628\u0639\u0629" },
@@ -17447,6 +17810,18 @@ Error generating stack: ` + i.message + `
     { to: "/reports", end: false, ic: "\u{1F9FE}", t: "\u0627\u0644\u062A\u0642\u0627\u0631\u064A\u0631" }
   ];
   function App() {
+    const [lock, , lockSv] = useLocalState("mh-lock.v1", null);
+    const [unlocked, setUnlocked] = (0, import_react.useState)(false);
+    (0, import_react.useEffect)(() => {
+      if (!lock) return;
+      const onVis = () => {
+        if (document.visibilityState === "hidden") setUnlocked(false);
+      };
+      document.addEventListener("visibilitychange", onVis);
+      return () => document.removeEventListener("visibilitychange", onVis);
+    }, [!!lock]);
+    if (!lockSv.ready) return null;
+    if (lock && !unlocked) return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(LockScreen, { lock, onOpen: () => setUnlocked(true) });
     return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(FileCard, { lang: "ar", dir: "rtl", className: "mh-card", style: { backgroundColor: "#C7A87B", backgroundImage: `url(${kraft_default})`, backgroundSize: "320px" }, children: [
       /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Hero, {}),
       /* @__PURE__ */ (0, import_jsx_runtime.jsx)("nav", { className: "mh-tabbar", "aria-label": "\u0623\u0642\u0633\u0627\u0645 \u0627\u0644\u062A\u0637\u0628\u064A\u0642", children: SECTIONS.map((s) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(NavLink, { to: s.to, end: s.end, children: [

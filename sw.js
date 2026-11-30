@@ -1,4 +1,4 @@
-const CACHE = 'muhasaba-v19';
+const CACHE = 'muhasaba-v20';
 const ASSETS = [
  "./",
  "./index.html",
