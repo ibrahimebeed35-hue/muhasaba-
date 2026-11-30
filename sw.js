@@ -1,4 +1,4 @@
-const CACHE = 'muhasaba-v20';
+const CACHE = 'muhasaba-v21';
 const ASSETS = [
  "./",
  "./index.html",
@@ -9,6 +9,21 @@ const ASSETS = [
  "./icon-512.png",
  "./SFOJZ3KC.csv",
  "./ZCPUNR5S.jpg",
+ "./H457AKQJ.jpg",
+ "./ZVJ77CIG.jpg",
+ "./RXRRERMN.jpg",
+ "./35A2NI7H.jpg",
+ "./VITOD5VG.jpg",
+ "./WN2BIM7R.jpg",
+ "./T26S3NT4.jpg",
+ "./2YKNWPCD.jpg",
+ "./GIXADSHZ.jpg",
+ "./M3VD2EYK.jpg",
+ "./HLYQVCQ2.jpg",
+ "./VNCHIEFK.jpg",
+ "./DJGW6NP6.jpg",
+ "./DFKPVNSE.jpg",
+ "./W4XG7LYD.jpg",
  "./V4AKSKLO.ttf",
  "./NGUTT33D.ttf",
  "./3H6SIXQI.ttf",
@@ -32,12 +47,13 @@ self.addEventListener('install', (e) => {
     e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', (e) => {
-    e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
+    e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE && k !== 'mh-podcast-v1').map((k) => caches.delete(k)))).then(() => self.clients.claim()));
 });
 self.addEventListener('fetch', (e) => {
     if (e.request.method !== 'GET') return;
     const p = new URL(e.request.url).pathname;
     if (p.endsWith('/update.html') || p.endsWith('/sw.js')) { e.respondWith(fetch(e.request)); return; }
+    if (p.includes('/podcast/')) return; // مقاطع البودكاست: يديرها التطبيق (تحميل اختياري) وليس الـ SW
     const core = e.request.mode === 'navigate' || p.endsWith('/') || p.endsWith('/index.html') || p.endsWith('/main.js') || p.endsWith('/main.css');
     if (core) {
         e.respondWith(

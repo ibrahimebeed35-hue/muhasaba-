@@ -1659,3 +1659,46 @@ body {
   color: #2b1c10;
   font-family: inherit;
 }
+.mh-pod-player {
+  border: 2px solid #2b1c10;
+  border-radius: 16px;
+  background: rgba(255, 251, 244, .85);
+  padding: 14px;
+  margin: 10px 0 16px;
+  text-align: center;
+}
+.mh-pod-now {
+  font-size: 15px;
+  color: #2b1c10;
+  margin-bottom: 10px;
+  line-height: 1.8;
+}
+.mh-pod-media {
+  width: 100%;
+  border-radius: 12px;
+  background: #000;
+  margin-bottom: 10px;
+  max-height: 340px;
+}
+.mh-pod-ep {
+  border-top: 1px solid rgba(43, 28, 16, .25);
+  padding: 10px 0;
+}
+.mh-pod-ep:first-of-type {
+  border-top: none;
+}
+.mh-pod-title {
+  font-size: 15.5px;
+  color: #2b1c10;
+  line-height: 1.8;
+}
+.mh-pod-meta {
+  font-size: 13px;
+  color: #5C4023;
+  margin: 2px 0 8px;
+}
+.mh-pod-btns {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}

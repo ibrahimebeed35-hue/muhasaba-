@@ -7435,7 +7435,7 @@ ${String(e6)}`), new Response(r, { status: 500, headers: { "Content-Type": "text
         "use strict";
         Cg.exports = Sg();
       });
-      Py = Rr((rr) => {
+      Py = Rr((rr2) => {
         "use strict";
         var m6 = te(), er = Dg();
         function O(e6) {
@@ -12381,42 +12381,42 @@ Error generating stack: ` + i.message + `
         } catch {
         }
         var To;
-        rr.__SECRET_INTERNALS_DO_NOT_USE_OR_YOU_WILL_BE_FIRED = pE;
-        rr.createPortal = function(e6, t) {
+        rr2.__SECRET_INTERNALS_DO_NOT_USE_OR_YOU_WILL_BE_FIRED = pE;
+        rr2.createPortal = function(e6, t) {
           var r = 2 < arguments.length && arguments[2] !== void 0 ? arguments[2] : null;
           if (!Kh(t)) throw Error(O(200));
           return dE(e6, t, null, r);
         };
-        rr.createRoot = function(e6, t) {
+        rr2.createRoot = function(e6, t) {
           if (!Kh(e6)) throw Error(O(299));
           var r = false, n = "", a = My;
           return t != null && (t.unstable_strictMode === true && (r = true), t.identifierPrefix !== void 0 && (n = t.identifierPrefix), t.onRecoverableError !== void 0 && (a = t.onRecoverableError)), t = Yh(e6, 1, false, null, null, r, false, n, a), e6[hn] = t.current, rl(e6.nodeType === 8 ? e6.parentNode : e6), new Gh(t);
         };
-        rr.findDOMNode = function(e6) {
+        rr2.findDOMNode = function(e6) {
           if (e6 == null) return null;
           if (e6.nodeType === 1) return e6;
           var t = e6._reactInternals;
           if (t === void 0) throw typeof e6.render == "function" ? Error(O(188)) : (e6 = Object.keys(e6).join(","), Error(O(268, e6)));
           return e6 = Zv(t), e6 = e6 === null ? null : e6.stateNode, e6;
         };
-        rr.flushSync = function(e6) {
+        rr2.flushSync = function(e6) {
           return $a(e6);
         };
-        rr.hydrate = function(e6, t, r) {
+        rr2.hydrate = function(e6, t, r) {
           if (!ju(t)) throw Error(O(200));
           return Hu(null, e6, t, true, r);
         };
-        rr.hydrateRoot = function(e6, t, r) {
+        rr2.hydrateRoot = function(e6, t, r) {
           if (!Kh(e6)) throw Error(O(405));
           var n = r != null && r.hydratedSources || null, a = false, i = "", o = My;
           if (r != null && (r.unstable_strictMode === true && (a = true), r.identifierPrefix !== void 0 && (i = r.identifierPrefix), r.onRecoverableError !== void 0 && (o = r.onRecoverableError)), t = Ly(t, null, e6, 1, r ?? null, a, false, i, o), e6[hn] = t.current, rl(e6), n) for (e6 = 0; e6 < n.length; e6++) r = n[e6], a = r._getVersion, a = a(r._source), t.mutableSourceEagerHydrationData == null ? t.mutableSourceEagerHydrationData = [r, a] : t.mutableSourceEagerHydrationData.push(r, a);
           return new Iu(t);
         };
-        rr.render = function(e6, t, r) {
+        rr2.render = function(e6, t, r) {
           if (!ju(t)) throw Error(O(200));
           return Hu(null, e6, t, false, r);
         };
-        rr.unmountComponentAtNode = function(e6) {
+        rr2.unmountComponentAtNode = function(e6) {
           if (!ju(e6)) throw Error(O(40));
           return e6._reactRootContainer ? ($a(function() {
             Hu(null, null, e6, false, function() {
@@ -12424,13 +12424,13 @@ Error generating stack: ` + i.message + `
             });
           }), true) : false;
         };
-        rr.unstable_batchedUpdates = Uh;
-        rr.unstable_renderSubtreeIntoContainer = function(e6, t, r, n) {
+        rr2.unstable_batchedUpdates = Uh;
+        rr2.unstable_renderSubtreeIntoContainer = function(e6, t, r, n) {
           if (!ju(r)) throw Error(O(200));
           if (e6 == null || e6._reactInternals === void 0) throw Error(O(38));
           return Hu(e6, t, r, false, n);
         };
-        rr.version = "18.3.1-next-f1338f8080-20240426";
+        rr2.version = "18.3.1-next-f1338f8080-20240426";
       });
       ml = Rr((HN, Ay) => {
         "use strict";
@@ -14469,21 +14469,147 @@ Error generating stack: ` + i.message + `
   // src/photos/kraft.jpg
   var kraft_default = "./ZCPUNR5S.jpg";
 
+  // src/photos/ico-noor.jpg
+  var ico_noor_default = "./H457AKQJ.jpg";
+
+  // src/photos/ico-rahma.jpg
+  var ico_rahma_default = "./ZVJ77CIG.jpg";
+
+  // src/photos/ico-ilm.jpg
+  var ico_ilm_default = "./RXRRERMN.jpg";
+
+  // src/photos/ico-jannah.jpg
+  var ico_jannah_default = "./35A2NI7H.jpg";
+
+  // src/photos/ico-mizan.jpg
+  var ico_mizan_default = "./VITOD5VG.jpg";
+
+  // src/photos/ico-qalb.jpg
+  var ico_qalb_default = "./WN2BIM7R.jpg";
+
+  // src/photos/ico-tariq.jpg
+  var ico_tariq_default = "./T26S3NT4.jpg";
+
+  // src/photos/ico-shajara.jpg
+  var ico_shajara_default = "./2YKNWPCD.jpg";
+
+  // src/photos/ico-layl.jpg
+  var ico_layl_default = "./GIXADSHZ.jpg";
+
+  // src/photos/ico-bahr.jpg
+  var ico_bahr_default = "./M3VD2EYK.jpg";
+
+  // src/photos/ico-jabal.jpg
+  var ico_jabal_default = "./HLYQVCQ2.jpg";
+
+  // src/photos/ico-miftah.jpg
+  var ico_miftah_default = "./VNCHIEFK.jpg";
+
+  // src/photos/ico-nabat.jpg
+  var ico_nabat_default = "./DJGW6NP6.jpg";
+
+  // src/photos/ico-nar.jpg
+  var ico_nar_default = "./DFKPVNSE.jpg";
+
+  // src/photos/ico-zahra.jpg
+  var ico_zahra_default = "./W4XG7LYD.jpg";
+
   // src/tafsirimg.ts
+  var ICONS = {
+    noor: ico_noor_default,
+    rahma: ico_rahma_default,
+    ilm: ico_ilm_default,
+    jannah: ico_jannah_default,
+    mizan: ico_mizan_default,
+    qalb: ico_qalb_default,
+    tariq: ico_tariq_default,
+    shajara: ico_shajara_default,
+    layl: ico_layl_default,
+    bahr: ico_bahr_default,
+    jabal: ico_jabal_default,
+    miftah: ico_miftah_default,
+    nabat: ico_nabat_default,
+    nar: ico_nar_default,
+    zahra: ico_zahra_default
+  };
+  function iconFor(t) {
+    const has = (...ws) => ws.some((w) => t.includes(w));
+    if (has("\u062C\u0646\u0629", "\u062C\u0646\u0627\u062A", "\u0627\u0644\u0641\u0631\u062F\u0648\u0633", "\u0646\u0639\u064A\u0645", "\u062F\u0627\u0631 \u0627\u0644\u0633\u0644\u0627\u0645", "\u0627\u0644\u062C\u0646\u0627\u0646")) return "jannah";
+    if (has("\u062C\u0647\u0646\u0645", "\u0627\u0644\u0646\u0627\u0631", "\u0646\u0627\u0631 ", "\u0639\u0630\u0627\u0628", "\u0627\u0644\u0633\u0639\u064A\u0631", "\u062D\u0631\u064A\u0642")) return "nar";
+    if (has("\u0631\u062D\u0645", "\u063A\u064A\u062B", "\u0645\u0637\u0631", "\u0633\u0642\u064A\u0627", "\u0627\u0644\u063A\u0648\u062B")) return "rahma";
+    if (has("\u0645\u064A\u0632\u0627\u0646", "\u0645\u0648\u0627\u0632\u064A\u0646", "\u0639\u062F\u0644", "\u062C\u0632\u0627\u0621", "\u0627\u0644\u062D\u0633\u0627\u0628", "\u064A\u062D\u0627\u0633\u0628")) return "mizan";
+    if (has("\u0635\u0631\u0627\u0637", "\u0637\u0631\u064A\u0642", "\u0633\u0628\u064A\u0644", "\u064A\u0647\u062F\u064A", "\u0627\u0644\u0647\u062F\u0649", "\u0647\u062F\u0627\u0647", "\u0627\u0647\u062A\u062F")) return "tariq";
+    if (has("\u0645\u0641\u062A\u0627\u062D", "\u0645\u0641\u0627\u062A\u064A\u062D", "\u0641\u062A\u062D", "\u0627\u0644\u0641\u0631\u062C", "\u064A\u0641\u062A\u062D", "\u0623\u0628\u0648\u0627\u0628", "\u0628\u0627\u0628 ")) return "miftah";
+    if (has("\u0642\u0644\u0628", "\u0642\u0644\u0648\u0628", "\u0625\u064A\u0645\u0627\u0646", "\u0622\u0645\u0646", "\u062A\u0642\u0648\u0649", "\u0627\u062A\u0642", "\u0635\u062F\u0631", "\u0646\u0641\u0627\u0642")) return "qalb";
+    if (has("\u0634\u062C\u0631", "\u0623\u0635\u0644\u0647\u0627", "\u0641\u0631\u0639\u0647\u0627", "\u0627\u0644\u0643\u0644\u0645\u0629 \u0627\u0644\u0637\u064A\u0628\u0629", "\u062B\u0628\u062A", "\u062B\u0628\u0627\u062A")) return "shajara";
+    if (has("\u0644\u064A\u0644", "\u0642\u0645\u0631", "\u0646\u062C\u0645", "\u0646\u062C\u0648\u0645", "\u0638\u0644\u0645\u0627\u062A", "\u0633\u062D\u0631")) return "layl";
+    if (has("\u0628\u062D\u0631", "\u0645\u0648\u062C", "\u063A\u0631\u0642", "\u0633\u0641\u064A\u0646\u0629", "\u0627\u0644\u0641\u0644\u0643", "\u0645\u0627\u0621")) return "bahr";
+    if (has("\u062C\u0628\u0644", "\u062C\u0628\u0627\u0644", "\u0631\u0648\u0627\u0633\u064A", "\u0623\u0631\u0636", "\u0633\u0645\u0627\u0648\u0627\u062A", "\u0627\u0644\u0633\u0645\u0627\u0621")) return "jabal";
+    if (has("\u0632\u0631\u0639", "\u0646\u0628\u0627\u062A", "\u062B\u0645\u0631", "\u0625\u062D\u0633\u0627\u0646", "\u0623\u062D\u0633\u0646", "\u0639\u0645\u0644 \u0635\u0627\u0644\u062D", "\u064A\u0646\u0645")) return "nabat";
+    if (has("\u0639\u0644\u0645", "\u064A\u0639\u0644\u0645", "\u0643\u062A\u0627\u0628", "\u0622\u064A\u0627\u062A", "\u0622\u064A\u0629", "\u0642\u0631\u0622\u0646", "\u064A\u062A\u0644\u0649", "\u062A\u0646\u0632\u064A\u0644")) return "ilm";
+    if (has("\u0646\u0648\u0631", "\u0636\u064A\u0627\u0621", "\u0634\u0645\u0633", "\u0641\u062C\u0631", "\u0636\u062D\u0649", "\u0633\u0631\u0627\u062C", "\u0623\u0636\u0627\u0621", "\u0625\u0634\u0631\u0627\u0642")) return "noor";
+    return "zahra";
+  }
+  function sentences(t) {
+    const rough = t.split(/(?<=[.!؟?])\s+/).map((s) => s.trim()).filter(Boolean);
+    const out = [];
+    for (const s of rough) {
+      if (s.length <= 240) {
+        out.push(s);
+        continue;
+      }
+      let rest = s;
+      while (rest.length > 240) {
+        const win = rest.slice(0, 240);
+        const cut = Math.max(win.lastIndexOf("\u060C"), win.lastIndexOf("\u061B"), win.lastIndexOf(":"));
+        const at = cut > 100 ? cut + 1 : 240;
+        out.push(rest.slice(0, at).trim());
+        rest = rest.slice(at).trim();
+      }
+      if (rest) out.push(rest);
+    }
+    return out;
+  }
   var W = 1080;
   var H6 = 1500;
   var PAD = 80;
   var TOP = 200;
   var BOT = 1380;
-  var AYAH_F = "46px 'Amiri Quran', 'Amiri', serif";
-  var TAF_F = "34px 'Cairo', sans-serif";
+  var AYAH_F = "44px 'Amiri Quran', 'Amiri', serif";
+  var TAF_F = "30px 'Cairo', sans-serif";
   var HEAD_F = "700 40px 'Aref Ruqaa', 'Cairo', serif";
   var SMALL_F = "26px 'Cairo', sans-serif";
+  var INK = "#2b1c10";
+  var SOFT = "#5C4023";
+  var KRAFT = "#C7A87B";
+  async function loadImg(src) {
+    return new Promise((res) => {
+      const i = new Image();
+      i.onload = () => res(i);
+      i.onerror = () => res(null);
+      i.src = src;
+    });
+  }
+  function rr(ctx, x, y, w, h, r) {
+    ctx.beginPath();
+    ctx.moveTo(x + r, y);
+    ctx.arcTo(x + w, y, x + w, y + h, r);
+    ctx.arcTo(x + w, y + h, x, y + h, r);
+    ctx.arcTo(x, y + h, x, y, r);
+    ctx.arcTo(x, y, x + w, y, r);
+    ctx.closePath();
+  }
   async function renderTafsirImages(title, sub, blocks) {
     try {
       await Promise.all([AYAH_F, TAF_F, HEAD_F, SMALL_F].map((f) => document.fonts.load(f, "\u0627\u0628")));
     } catch {
     }
+    const need = /* @__PURE__ */ new Set(["zahra"]);
+    for (const b of blocks) if (b.k === "tafsir") sentences(b.t).forEach((s) => need.add(iconFor(s)));
+    const imgs = {};
+    await Promise.all([...need].map(async (k) => {
+      imgs[k] = await loadImg(ICONS[k]);
+    }));
     const mk = () => {
       const c = document.createElement("canvas");
       c.width = W;
@@ -14494,27 +14620,29 @@ Error generating stack: ` + i.message + `
     let cv = mk();
     let ctx = cv.getContext("2d");
     let y = TOP;
+    let pathOpen = false;
     const base = () => {
       ctx.direction = "rtl";
       ctx.textAlign = "right";
       ctx.textBaseline = "alphabetic";
     };
     const frame = () => {
-      ctx.fillStyle = "#C7A87B";
+      ctx.fillStyle = KRAFT;
       ctx.fillRect(0, 0, W, H6);
-      ctx.strokeStyle = "#2b1c10";
+      ctx.strokeStyle = INK;
       ctx.lineWidth = 4;
       ctx.strokeRect(30, 30, W - 60, H6 - 60);
       base();
-      ctx.fillStyle = "#2b1c10";
+      ctx.fillStyle = INK;
       ctx.font = HEAD_F;
       ctx.fillText(title, W - PAD, 100);
-      ctx.fillStyle = "#5C4023";
+      ctx.fillStyle = SOFT;
       ctx.font = SMALL_F;
       ctx.fillText(sub, W - PAD, 148);
-      ctx.fillStyle = "#2b1c10";
+      ctx.fillStyle = INK;
       ctx.fillRect(PAD, 168, W - 2 * PAD, 2);
       y = TOP;
+      pathOpen = false;
     };
     frame();
     const newPage = () => {
@@ -14537,24 +14665,100 @@ Error generating stack: ` + i.message + `
       if (line) out.push(line);
       return out;
     };
-    for (const b of blocks) {
-      const font = b.k === "ayah" ? AYAH_F : b.k === "surah" ? HEAD_F : b.k === "range" ? SMALL_F : TAF_F;
-      const lh = b.k === "ayah" ? 86 : b.k === "surah" ? 80 : b.k === "range" ? 44 : 60;
-      const lines = wrap(b.t, font, W - 2 * PAD);
-      const gapAfter = b.k === "ayah" ? 14 : b.k === "tafsir" ? 26 : 10;
-      if (b.k === "surah" && y > BOT - 300) newPage();
-      for (const l of lines) {
-        if (y + lh > BOT) newPage();
-        base();
-        ctx.font = font;
-        ctx.fillStyle = b.k === "range" ? "#5C4023" : "#2b1c10";
-        if (b.k === "surah") {
-          ctx.textAlign = "center";
-          ctx.fillText(l, W / 2, y + lh * 0.7);
-        } else ctx.fillText(l, W - PAD, y + lh * 0.7);
-        y += lh;
+    const LINEX = W - PAD - 44, NODE_R = 34, GAP = 22;
+    const drawStem = (fromY, toY) => {
+      ctx.strokeStyle = SOFT;
+      ctx.lineWidth = 3;
+      ctx.beginPath();
+      ctx.moveTo(LINEX, fromY);
+      ctx.lineTo(LINEX, toY);
+      ctx.stroke();
+    };
+    const drawNode = (s, lastAyah) => {
+      const cardX = PAD, cardW = LINEX - NODE_R - 26 - PAD;
+      const lines = wrap(s, TAF_F, cardW - 44);
+      const lh = 46, cardH = lines.length * lh + 36;
+      if (y + cardH + GAP > BOT) {
+        newPage();
       }
-      y += gapAfter;
+      const cy = y + cardH / 2;
+      if (pathOpen) drawStem(y - GAP, y);
+      else pathOpen = true;
+      ctx.fillStyle = "rgba(255,248,235,0.55)";
+      rr(ctx, cardX, y, cardW, cardH, 20);
+      ctx.fill();
+      ctx.strokeStyle = INK;
+      ctx.lineWidth = 2;
+      rr(ctx, cardX, y, cardW, cardH, 20);
+      ctx.stroke();
+      ctx.beginPath();
+      ctx.arc(LINEX, cy, NODE_R + 5, 0, Math.PI * 2);
+      ctx.fillStyle = "#f3e7cf";
+      ctx.fill();
+      ctx.strokeStyle = INK;
+      ctx.lineWidth = 2.5;
+      ctx.stroke();
+      const img = imgs[iconFor(s)];
+      if (img) {
+        ctx.save();
+        ctx.beginPath();
+        ctx.arc(LINEX, cy, NODE_R, 0, Math.PI * 2);
+        ctx.clip();
+        ctx.drawImage(img, LINEX - NODE_R, cy - NODE_R, NODE_R * 2, NODE_R * 2);
+        ctx.restore();
+      }
+      base();
+      ctx.font = TAF_F;
+      ctx.fillStyle = INK;
+      let ty = y + 30 + lh * 0.4;
+      for (const l of lines) {
+        ctx.fillText(l, cardX + cardW - 22, ty);
+        ty += lh;
+      }
+      y += cardH + GAP;
+      void lastAyah;
+    };
+    for (const b of blocks) {
+      if (b.k === "surah") {
+        if (y > BOT - 140) newPage();
+        base();
+        ctx.font = HEAD_F;
+        ctx.fillStyle = INK;
+        ctx.textAlign = "center";
+        ctx.fillText(b.t, W / 2, y + 40);
+        y += 72;
+        pathOpen = false;
+      } else if (b.k === "range") {
+        base();
+        ctx.font = SMALL_F;
+        ctx.fillStyle = SOFT;
+        ctx.fillText(b.t, W - PAD, y + 26);
+        y += 44;
+        pathOpen = false;
+      } else if (b.k === "ayah") {
+        const lines = wrap(b.t, AYAH_F, W - 2 * PAD - 56);
+        const bandH = lines.length * 82 + 44;
+        if (y + bandH + 26 > BOT) newPage();
+        ctx.fillStyle = "rgba(92,64,35,0.22)";
+        rr(ctx, PAD, y, W - 2 * PAD, bandH, 24);
+        ctx.fill();
+        ctx.strokeStyle = INK;
+        ctx.lineWidth = 2.5;
+        rr(ctx, PAD, y, W - 2 * PAD, bandH, 24);
+        ctx.stroke();
+        base();
+        ctx.font = AYAH_F;
+        ctx.fillStyle = INK;
+        let ty = y + 30 + 82 * 0.55;
+        for (const l of lines) {
+          ctx.fillText(l, W - PAD - 28, ty);
+          ty += 82;
+        }
+        y += bandH + 30;
+        pathOpen = false;
+      } else {
+        for (const s of sentences(b.t)) drawNode(s, false);
+      }
     }
     pages.push(cv);
     const n = pages.length;
@@ -14564,10 +14768,10 @@ Error generating stack: ` + i.message + `
       const g = c.getContext("2d");
       g.direction = "rtl";
       g.textAlign = "center";
-      g.fillStyle = "#5C4023";
+      g.fillStyle = SOFT;
       g.font = SMALL_F;
       const arN = (x) => String(x).replace(/[0-9]/g, (d) => "\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669"[+d]);
-      g.fillText(`\u0635\u0641\u062D\u0629 ${arN(i + 1)} \u0645\u0646 ${arN(n)}  \u2022  \u062A\u0641\u0633\u064A\u0631 \u0627\u0644\u0633\u0639\u062F\u064A`, W / 2, H6 - 55);
+      g.fillText(`\u0635\u0641\u062D\u0629 ${arN(i + 1)} \u0645\u0646 ${arN(n)}  \u2022  \u062E\u0631\u064A\u0637\u0629 \u0627\u0644\u0645\u0639\u0627\u0646\u064A \u0645\u0646 \u062A\u0641\u0633\u064A\u0631 \u0627\u0644\u0633\u0639\u062F\u064A`, W / 2, H6 - 55);
       blobs.push(await new Promise((res, rej) => c.toBlob((b) => b ? res(b) : rej(new Error("toBlob")), "image/png")));
     }
     return blobs;
@@ -14627,6 +14831,9 @@ Error generating stack: ` + i.message + `
       return false;
     }
   }
+
+  // src/podcast.ts
+  var LOCAL = typeof location !== "undefined" && (location.hostname === "localhost" || location.hostname === "127.0.0.1");
 
   // src/challenges.ts
   var CHALLENGES = [
@@ -16787,7 +16994,8 @@ Error generating stack: ` + i.message + `
       setBusy(true);
       setErr("");
       try {
-        const blobs = await renderTafsirImages(title, sub, make());
+        const bl2 = make();
+        const blobs = await renderTafsirImages(title, sub, bl2);
         setImgs(blobs.map((b) => ({ blob: b, url: URL.createObjectURL(b) })));
       } catch {
         setErr("\u062A\u0639\u0630\u0651\u0631 \u0625\u0646\u0634\u0627\u0621 \u0627\u0644\u0635\u0648\u0631\u060C \u062D\u0627\u0648\u0644\u064A \u0645\u0631\u0629 \u0623\u062E\u0631\u0649 \u{1F33F}");
