@@ -746,28 +746,28 @@ body {
 }
 @font-face {
   font-family: GT America;
-  src: url("https://filerevision-01m8ve305r16pb6md6mv18e5kw.instinctusercontent.com/assets/2L3TNOC4.woff2?lease=eyJmIjoiZmlsZS0wMU04Q001Rk1IVFZCUVBOQVkxN1I1QVZTOCIsInIiOiJmaWxlcmV2aXNpb24tMDFNOFZFMzA1UjE2UEI2TUQ2TVYxOEU1S1ciLCJvIjoidXNlci0wMU03WkhNSzU1UkFLREZDODJYMFRKR01QSCIsInUiOiJ1c2VyLTAxTTdaSE1LNTVSQUtERkM4MlgwVEpHTVBIIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNN1pITUs1NVJBS0RGQzgyWDBUSkdNUEgvaG9zdGVkLWZpbGUvZmlsZS0wMU04Q001Rk1IVFZCUVBOQVkxN1I1QVZTOC8xZjM3ODhhM2IwYzQ4MzgxNjBmMmQ1ZDRiMmJkOWFkMzM3NDFhZmVhYmFhYzdlYjE4M2M4NzM1OWE1NjUwOTFmIiwiaSI6MTc5NjIxNzcyNSwiZSI6MTc5NjIxNzc4NX0.cQhUVQ1igTthNAKglDv3aSFePEk1DxX1RfiqDkKqN5U") format("woff2");
+  src: url("./assets/2L3TNOC4.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: GT America;
-  src: url("https://filerevision-01m8ve305r16pb6md6mv18e5kw.instinctusercontent.com/assets/GWBPHQBQ.woff2?lease=eyJmIjoiZmlsZS0wMU04Q001Rk1IVFZCUVBOQVkxN1I1QVZTOCIsInIiOiJmaWxlcmV2aXNpb24tMDFNOFZFMzA1UjE2UEI2TUQ2TVYxOEU1S1ciLCJvIjoidXNlci0wMU03WkhNSzU1UkFLREZDODJYMFRKR01QSCIsInUiOiJ1c2VyLTAxTTdaSE1LNTVSQUtERkM4MlgwVEpHTVBIIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNN1pITUs1NVJBS0RGQzgyWDBUSkdNUEgvaG9zdGVkLWZpbGUvZmlsZS0wMU04Q001Rk1IVFZCUVBOQVkxN1I1QVZTOC8xZjM3ODhhM2IwYzQ4MzgxNjBmMmQ1ZDRiMmJkOWFkMzM3NDFhZmVhYmFhYzdlYjE4M2M4NzM1OWE1NjUwOTFmIiwiaSI6MTc5NjIxNzcyNSwiZSI6MTc5NjIxNzc4NX0.cQhUVQ1igTthNAKglDv3aSFePEk1DxX1RfiqDkKqN5U") format("woff2");
+  src: url("./assets/GWBPHQBQ.woff2") format("woff2");
   font-weight: 500;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: GT America;
-  src: url("https://filerevision-01m8ve305r16pb6md6mv18e5kw.instinctusercontent.com/assets/6HBTCF3E.woff2?lease=eyJmIjoiZmlsZS0wMU04Q001Rk1IVFZCUVBOQVkxN1I1QVZTOCIsInIiOiJmaWxlcmV2aXNpb24tMDFNOFZFMzA1UjE2UEI2TUQ2TVYxOEU1S1ciLCJvIjoidXNlci0wMU03WkhNSzU1UkFLREZDODJYMFRKR01QSCIsInUiOiJ1c2VyLTAxTTdaSE1LNTVSQUtERkM4MlgwVEpHTVBIIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNN1pITUs1NVJBS0RGQzgyWDBUSkdNUEgvaG9zdGVkLWZpbGUvZmlsZS0wMU04Q001Rk1IVFZCUVBOQVkxN1I1QVZTOC8xZjM3ODhhM2IwYzQ4MzgxNjBmMmQ1ZDRiMmJkOWFkMzM3NDFhZmVhYmFhYzdlYjE4M2M4NzM1OWE1NjUwOTFmIiwiaSI6MTc5NjIxNzcyNSwiZSI6MTc5NjIxNzc4NX0.cQhUVQ1igTthNAKglDv3aSFePEk1DxX1RfiqDkKqN5U") format("woff2");
+  src: url("./assets/6HBTCF3E.woff2") format("woff2");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: Season Mix;
-  src: url("https://filerevision-01m8ve305r16pb6md6mv18e5kw.instinctusercontent.com/assets/7UAGB34N.woff2?lease=eyJmIjoiZmlsZS0wMU04Q001Rk1IVFZCUVBOQVkxN1I1QVZTOCIsInIiOiJmaWxlcmV2aXNpb24tMDFNOFZFMzA1UjE2UEI2TUQ2TVYxOEU1S1ciLCJvIjoidXNlci0wMU03WkhNSzU1UkFLREZDODJYMFRKR01QSCIsInUiOiJ1c2VyLTAxTTdaSE1LNTVSQUtERkM4MlgwVEpHTVBIIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNN1pITUs1NVJBS0RGQzgyWDBUSkdNUEgvaG9zdGVkLWZpbGUvZmlsZS0wMU04Q001Rk1IVFZCUVBOQVkxN1I1QVZTOC8xZjM3ODhhM2IwYzQ4MzgxNjBmMmQ1ZDRiMmJkOWFkMzM3NDFhZmVhYmFhYzdlYjE4M2M4NzM1OWE1NjUwOTFmIiwiaSI6MTc5NjIxNzcyNSwiZSI6MTc5NjIxNzc4NX0.cQhUVQ1igTthNAKglDv3aSFePEk1DxX1RfiqDkKqN5U") format("woff2");
+  src: url("./assets/7UAGB34N.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -775,7 +775,7 @@ body {
 }
 @font-face {
   font-family: Season Mix;
-  src: url("https://filerevision-01m8ve305r16pb6md6mv18e5kw.instinctusercontent.com/assets/ZITNQAWX.woff2?lease=eyJmIjoiZmlsZS0wMU04Q001Rk1IVFZCUVBOQVkxN1I1QVZTOCIsInIiOiJmaWxlcmV2aXNpb24tMDFNOFZFMzA1UjE2UEI2TUQ2TVYxOEU1S1ciLCJvIjoidXNlci0wMU03WkhNSzU1UkFLREZDODJYMFRKR01QSCIsInUiOiJ1c2VyLTAxTTdaSE1LNTVSQUtERkM4MlgwVEpHTVBIIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNN1pITUs1NVJBS0RGQzgyWDBUSkdNUEgvaG9zdGVkLWZpbGUvZmlsZS0wMU04Q001Rk1IVFZCUVBOQVkxN1I1QVZTOC8xZjM3ODhhM2IwYzQ4MzgxNjBmMmQ1ZDRiMmJkOWFkMzM3NDFhZmVhYmFhYzdlYjE4M2M4NzM1OWE1NjUwOTFmIiwiaSI6MTc5NjIxNzcyNSwiZSI6MTc5NjIxNzc4NX0.cQhUVQ1igTthNAKglDv3aSFePEk1DxX1RfiqDkKqN5U") format("woff2");
+  src: url("./assets/ZITNQAWX.woff2") format("woff2");
   font-weight: 500;
   font-style: normal;
   font-display: swap;
@@ -783,28 +783,28 @@ body {
 }
 @font-face {
   font-family: Aime;
-  src: url("https://filerevision-01m8ve305r16pb6md6mv18e5kw.instinctusercontent.com/assets/RK4X2PXO.woff2?lease=eyJmIjoiZmlsZS0wMU04Q001Rk1IVFZCUVBOQVkxN1I1QVZTOCIsInIiOiJmaWxlcmV2aXNpb24tMDFNOFZFMzA1UjE2UEI2TUQ2TVYxOEU1S1ciLCJvIjoidXNlci0wMU03WkhNSzU1UkFLREZDODJYMFRKR01QSCIsInUiOiJ1c2VyLTAxTTdaSE1LNTVSQUtERkM4MlgwVEpHTVBIIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNN1pITUs1NVJBS0RGQzgyWDBUSkdNUEgvaG9zdGVkLWZpbGUvZmlsZS0wMU04Q001Rk1IVFZCUVBOQVkxN1I1QVZTOC8xZjM3ODhhM2IwYzQ4MzgxNjBmMmQ1ZDRiMmJkOWFkMzM3NDFhZmVhYmFhYzdlYjE4M2M4NzM1OWE1NjUwOTFmIiwiaSI6MTc5NjIxNzcyNSwiZSI6MTc5NjIxNzc4NX0.cQhUVQ1igTthNAKglDv3aSFePEk1DxX1RfiqDkKqN5U") format("woff2");
+  src: url("./assets/RK4X2PXO.woff2") format("woff2");
   font-weight: 300;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: Aime;
-  src: url("https://filerevision-01m8ve305r16pb6md6mv18e5kw.instinctusercontent.com/assets/E34RMFMI.woff2?lease=eyJmIjoiZmlsZS0wMU04Q001Rk1IVFZCUVBOQVkxN1I1QVZTOCIsInIiOiJmaWxlcmV2aXNpb24tMDFNOFZFMzA1UjE2UEI2TUQ2TVYxOEU1S1ciLCJvIjoidXNlci0wMU03WkhNSzU1UkFLREZDODJYMFRKR01QSCIsInUiOiJ1c2VyLTAxTTdaSE1LNTVSQUtERkM4MlgwVEpHTVBIIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNN1pITUs1NVJBS0RGQzgyWDBUSkdNUEgvaG9zdGVkLWZpbGUvZmlsZS0wMU04Q001Rk1IVFZCUVBOQVkxN1I1QVZTOC8xZjM3ODhhM2IwYzQ4MzgxNjBmMmQ1ZDRiMmJkOWFkMzM3NDFhZmVhYmFhYzdlYjE4M2M4NzM1OWE1NjUwOTFmIiwiaSI6MTc5NjIxNzcyNSwiZSI6MTc5NjIxNzc4NX0.cQhUVQ1igTthNAKglDv3aSFePEk1DxX1RfiqDkKqN5U") format("woff2");
+  src: url("./assets/E34RMFMI.woff2") format("woff2");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: Aime;
-  src: url("https://filerevision-01m8ve305r16pb6md6mv18e5kw.instinctusercontent.com/assets/DCUCO6EG.woff2?lease=eyJmIjoiZmlsZS0wMU04Q001Rk1IVFZCUVBOQVkxN1I1QVZTOCIsInIiOiJmaWxlcmV2aXNpb24tMDFNOFZFMzA1UjE2UEI2TUQ2TVYxOEU1S1ciLCJvIjoidXNlci0wMU03WkhNSzU1UkFLREZDODJYMFRKR01QSCIsInUiOiJ1c2VyLTAxTTdaSE1LNTVSQUtERkM4MlgwVEpHTVBIIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNN1pITUs1NVJBS0RGQzgyWDBUSkdNUEgvaG9zdGVkLWZpbGUvZmlsZS0wMU04Q001Rk1IVFZCUVBOQVkxN1I1QVZTOC8xZjM3ODhhM2IwYzQ4MzgxNjBmMmQ1ZDRiMmJkOWFkMzM3NDFhZmVhYmFhYzdlYjE4M2M4NzM1OWE1NjUwOTFmIiwiaSI6MTc5NjIxNzcyNSwiZSI6MTc5NjIxNzc4NX0.cQhUVQ1igTthNAKglDv3aSFePEk1DxX1RfiqDkKqN5U") format("woff2");
+  src: url("./assets/DCUCO6EG.woff2") format("woff2");
   font-weight: 800;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: KMR Melange Grotesk;
-  src: url("https://filerevision-01m8ve305r16pb6md6mv18e5kw.instinctusercontent.com/assets/WM77GZQE.ttf?lease=eyJmIjoiZmlsZS0wMU04Q001Rk1IVFZCUVBOQVkxN1I1QVZTOCIsInIiOiJmaWxlcmV2aXNpb24tMDFNOFZFMzA1UjE2UEI2TUQ2TVYxOEU1S1ciLCJvIjoidXNlci0wMU03WkhNSzU1UkFLREZDODJYMFRKR01QSCIsInUiOiJ1c2VyLTAxTTdaSE1LNTVSQUtERkM4MlgwVEpHTVBIIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNN1pITUs1NVJBS0RGQzgyWDBUSkdNUEgvaG9zdGVkLWZpbGUvZmlsZS0wMU04Q001Rk1IVFZCUVBOQVkxN1I1QVZTOC8xZjM3ODhhM2IwYzQ4MzgxNjBmMmQ1ZDRiMmJkOWFkMzM3NDFhZmVhYmFhYzdlYjE4M2M4NzM1OWE1NjUwOTFmIiwiaSI6MTc5NjIxNzcyNSwiZSI6MTc5NjIxNzc4NX0.cQhUVQ1igTthNAKglDv3aSFePEk1DxX1RfiqDkKqN5U") format("truetype");
+  src: url("./assets/WM77GZQE.ttf") format("truetype");
   font-weight: 350;
   font-style: normal;
   font-display: swap;
@@ -812,7 +812,7 @@ body {
 }
 @font-face {
   font-family: KMR Melange Grotesk;
-  src: url("https://filerevision-01m8ve305r16pb6md6mv18e5kw.instinctusercontent.com/assets/EDUFJISK.woff2?lease=eyJmIjoiZmlsZS0wMU04Q001Rk1IVFZCUVBOQVkxN1I1QVZTOCIsInIiOiJmaWxlcmV2aXNpb24tMDFNOFZFMzA1UjE2UEI2TUQ2TVYxOEU1S1ciLCJvIjoidXNlci0wMU03WkhNSzU1UkFLREZDODJYMFRKR01QSCIsInUiOiJ1c2VyLTAxTTdaSE1LNTVSQUtERkM4MlgwVEpHTVBIIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNN1pITUs1NVJBS0RGQzgyWDBUSkdNUEgvaG9zdGVkLWZpbGUvZmlsZS0wMU04Q001Rk1IVFZCUVBOQVkxN1I1QVZTOC8xZjM3ODhhM2IwYzQ4MzgxNjBmMmQ1ZDRiMmJkOWFkMzM3NDFhZmVhYmFhYzdlYjE4M2M4NzM1OWE1NjUwOTFmIiwiaSI6MTc5NjIxNzcyNSwiZSI6MTc5NjIxNzc4NX0.cQhUVQ1igTthNAKglDv3aSFePEk1DxX1RfiqDkKqN5U") format("woff2");
+  src: url("./assets/EDUFJISK.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -820,7 +820,7 @@ body {
 }
 @font-face {
   font-family: KMR Melange Grotesk;
-  src: url("https://filerevision-01m8ve305r16pb6md6mv18e5kw.instinctusercontent.com/assets/ESVYJHOG.woff2?lease=eyJmIjoiZmlsZS0wMU04Q001Rk1IVFZCUVBOQVkxN1I1QVZTOCIsInIiOiJmaWxlcmV2aXNpb24tMDFNOFZFMzA1UjE2UEI2TUQ2TVYxOEU1S1ciLCJvIjoidXNlci0wMU03WkhNSzU1UkFLREZDODJYMFRKR01QSCIsInUiOiJ1c2VyLTAxTTdaSE1LNTVSQUtERkM4MlgwVEpHTVBIIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNN1pITUs1NVJBS0RGQzgyWDBUSkdNUEgvaG9zdGVkLWZpbGUvZmlsZS0wMU04Q001Rk1IVFZCUVBOQVkxN1I1QVZTOC8xZjM3ODhhM2IwYzQ4MzgxNjBmMmQ1ZDRiMmJkOWFkMzM3NDFhZmVhYmFhYzdlYjE4M2M4NzM1OWE1NjUwOTFmIiwiaSI6MTc5NjIxNzcyNSwiZSI6MTc5NjIxNzc4NX0.cQhUVQ1igTthNAKglDv3aSFePEk1DxX1RfiqDkKqN5U") format("woff2");
+  src: url("./assets/ESVYJHOG.woff2") format("woff2");
   font-weight: 500;
   font-style: normal;
   font-display: swap;
@@ -828,7 +828,7 @@ body {
 }
 @font-face {
   font-family: KMR Melange Grotesk;
-  src: url("https://filerevision-01m8ve305r16pb6md6mv18e5kw.instinctusercontent.com/assets/PQNVRRKH.otf?lease=eyJmIjoiZmlsZS0wMU04Q001Rk1IVFZCUVBOQVkxN1I1QVZTOCIsInIiOiJmaWxlcmV2aXNpb24tMDFNOFZFMzA1UjE2UEI2TUQ2TVYxOEU1S1ciLCJvIjoidXNlci0wMU03WkhNSzU1UkFLREZDODJYMFRKR01QSCIsInUiOiJ1c2VyLTAxTTdaSE1LNTVSQUtERkM4MlgwVEpHTVBIIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNN1pITUs1NVJBS0RGQzgyWDBUSkdNUEgvaG9zdGVkLWZpbGUvZmlsZS0wMU04Q001Rk1IVFZCUVBOQVkxN1I1QVZTOC8xZjM3ODhhM2IwYzQ4MzgxNjBmMmQ1ZDRiMmJkOWFkMzM3NDFhZmVhYmFhYzdlYjE4M2M4NzM1OWE1NjUwOTFmIiwiaSI6MTc5NjIxNzcyNSwiZSI6MTc5NjIxNzc4NX0.cQhUVQ1igTthNAKglDv3aSFePEk1DxX1RfiqDkKqN5U") format("opentype");
+  src: url("./assets/PQNVRRKH.otf") format("opentype");
   font-weight: 600;
   font-style: normal;
   font-display: swap;
@@ -1066,7 +1066,7 @@ body {
 }
 @font-face {
   font-family: Aime;
-  src: url("https://filerevision-01m8ve305r16pb6md6mv18e5kw.instinctusercontent.com/assets/KZYIEKM3.woff2?lease=eyJmIjoiZmlsZS0wMU04Q001Rk1IVFZCUVBOQVkxN1I1QVZTOCIsInIiOiJmaWxlcmV2aXNpb24tMDFNOFZFMzA1UjE2UEI2TUQ2TVYxOEU1S1ciLCJvIjoidXNlci0wMU03WkhNSzU1UkFLREZDODJYMFRKR01QSCIsInUiOiJ1c2VyLTAxTTdaSE1LNTVSQUtERkM4MlgwVEpHTVBIIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNN1pITUs1NVJBS0RGQzgyWDBUSkdNUEgvaG9zdGVkLWZpbGUvZmlsZS0wMU04Q001Rk1IVFZCUVBOQVkxN1I1QVZTOC8xZjM3ODhhM2IwYzQ4MzgxNjBmMmQ1ZDRiMmJkOWFkMzM3NDFhZmVhYmFhYzdlYjE4M2M4NzM1OWE1NjUwOTFmIiwiaSI6MTc5NjIxNzcyNSwiZSI6MTc5NjIxNzc4NX0.cQhUVQ1igTthNAKglDv3aSFePEk1DxX1RfiqDkKqN5U") format("woff2");
+  src: url("./assets/KZYIEKM3.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -4986,31 +4986,31 @@ button.file-compare-head {
 /* src/style.css */
 @font-face {
   font-family: "Cairo";
-  src: url("https://filerevision-01m8ve305r16pb6md6mv18e5kw.instinctusercontent.com/assets/V4AKSKLO.ttf?lease=eyJmIjoiZmlsZS0wMU04Q001Rk1IVFZCUVBOQVkxN1I1QVZTOCIsInIiOiJmaWxlcmV2aXNpb24tMDFNOFZFMzA1UjE2UEI2TUQ2TVYxOEU1S1ciLCJvIjoidXNlci0wMU03WkhNSzU1UkFLREZDODJYMFRKR01QSCIsInUiOiJ1c2VyLTAxTTdaSE1LNTVSQUtERkM4MlgwVEpHTVBIIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNN1pITUs1NVJBS0RGQzgyWDBUSkdNUEgvaG9zdGVkLWZpbGUvZmlsZS0wMU04Q001Rk1IVFZCUVBOQVkxN1I1QVZTOC8xZjM3ODhhM2IwYzQ4MzgxNjBmMmQ1ZDRiMmJkOWFkMzM3NDFhZmVhYmFhYzdlYjE4M2M4NzM1OWE1NjUwOTFmIiwiaSI6MTc5NjIxNzcyNSwiZSI6MTc5NjIxNzc4NX0.cQhUVQ1igTthNAKglDv3aSFePEk1DxX1RfiqDkKqN5U") format("truetype");
+  src: url("./assets/V4AKSKLO.ttf") format("truetype");
   font-weight: 200 1000;
   font-display: swap;
 }
 @font-face {
   font-family: "Dancing Script";
-  src: url("https://filerevision-01m8ve305r16pb6md6mv18e5kw.instinctusercontent.com/assets/NGUTT33D.ttf?lease=eyJmIjoiZmlsZS0wMU04Q001Rk1IVFZCUVBOQVkxN1I1QVZTOCIsInIiOiJmaWxlcmV2aXNpb24tMDFNOFZFMzA1UjE2UEI2TUQ2TVYxOEU1S1ciLCJvIjoidXNlci0wMU03WkhNSzU1UkFLREZDODJYMFRKR01QSCIsInUiOiJ1c2VyLTAxTTdaSE1LNTVSQUtERkM4MlgwVEpHTVBIIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNN1pITUs1NVJBS0RGQzgyWDBUSkdNUEgvaG9zdGVkLWZpbGUvZmlsZS0wMU04Q001Rk1IVFZCUVBOQVkxN1I1QVZTOC8xZjM3ODhhM2IwYzQ4MzgxNjBmMmQ1ZDRiMmJkOWFkMzM3NDFhZmVhYmFhYzdlYjE4M2M4NzM1OWE1NjUwOTFmIiwiaSI6MTc5NjIxNzcyNSwiZSI6MTc5NjIxNzc4NX0.cQhUVQ1igTthNAKglDv3aSFePEk1DxX1RfiqDkKqN5U") format("truetype");
+  src: url("./assets/NGUTT33D.ttf") format("truetype");
   font-weight: 400 700;
   font-display: swap;
 }
 @font-face {
   font-family: "Aref Ruqaa";
-  src: url("https://filerevision-01m8ve305r16pb6md6mv18e5kw.instinctusercontent.com/assets/3H6SIXQI.ttf?lease=eyJmIjoiZmlsZS0wMU04Q001Rk1IVFZCUVBOQVkxN1I1QVZTOCIsInIiOiJmaWxlcmV2aXNpb24tMDFNOFZFMzA1UjE2UEI2TUQ2TVYxOEU1S1ciLCJvIjoidXNlci0wMU03WkhNSzU1UkFLREZDODJYMFRKR01QSCIsInUiOiJ1c2VyLTAxTTdaSE1LNTVSQUtERkM4MlgwVEpHTVBIIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNN1pITUs1NVJBS0RGQzgyWDBUSkdNUEgvaG9zdGVkLWZpbGUvZmlsZS0wMU04Q001Rk1IVFZCUVBOQVkxN1I1QVZTOC8xZjM3ODhhM2IwYzQ4MzgxNjBmMmQ1ZDRiMmJkOWFkMzM3NDFhZmVhYmFhYzdlYjE4M2M4NzM1OWE1NjUwOTFmIiwiaSI6MTc5NjIxNzcyNSwiZSI6MTc5NjIxNzc4NX0.cQhUVQ1igTthNAKglDv3aSFePEk1DxX1RfiqDkKqN5U") format("truetype");
+  src: url("./assets/3H6SIXQI.ttf") format("truetype");
   font-weight: 400;
   font-display: swap;
 }
 @font-face {
   font-family: "Aref Ruqaa";
-  src: url("https://filerevision-01m8ve305r16pb6md6mv18e5kw.instinctusercontent.com/assets/IMRJKNAJ.ttf?lease=eyJmIjoiZmlsZS0wMU04Q001Rk1IVFZCUVBOQVkxN1I1QVZTOCIsInIiOiJmaWxlcmV2aXNpb24tMDFNOFZFMzA1UjE2UEI2TUQ2TVYxOEU1S1ciLCJvIjoidXNlci0wMU03WkhNSzU1UkFLREZDODJYMFRKR01QSCIsInUiOiJ1c2VyLTAxTTdaSE1LNTVSQUtERkM4MlgwVEpHTVBIIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNN1pITUs1NVJBS0RGQzgyWDBUSkdNUEgvaG9zdGVkLWZpbGUvZmlsZS0wMU04Q001Rk1IVFZCUVBOQVkxN1I1QVZTOC8xZjM3ODhhM2IwYzQ4MzgxNjBmMmQ1ZDRiMmJkOWFkMzM3NDFhZmVhYmFhYzdlYjE4M2M4NzM1OWE1NjUwOTFmIiwiaSI6MTc5NjIxNzcyNSwiZSI6MTc5NjIxNzc4NX0.cQhUVQ1igTthNAKglDv3aSFePEk1DxX1RfiqDkKqN5U") format("truetype");
+  src: url("./assets/IMRJKNAJ.ttf") format("truetype");
   font-weight: 700;
   font-display: swap;
 }
 @font-face {
   font-family: "Amiri Quran";
-  src: url("https://filerevision-01m8ve305r16pb6md6mv18e5kw.instinctusercontent.com/assets/LFN3QLXR.ttf?lease=eyJmIjoiZmlsZS0wMU04Q001Rk1IVFZCUVBOQVkxN1I1QVZTOCIsInIiOiJmaWxlcmV2aXNpb24tMDFNOFZFMzA1UjE2UEI2TUQ2TVYxOEU1S1ciLCJvIjoidXNlci0wMU03WkhNSzU1UkFLREZDODJYMFRKR01QSCIsInUiOiJ1c2VyLTAxTTdaSE1LNTVSQUtERkM4MlgwVEpHTVBIIiwibSI6ImxhcmdlLXBheWxvYWRzL3VzZXItMDFNN1pITUs1NVJBS0RGQzgyWDBUSkdNUEgvaG9zdGVkLWZpbGUvZmlsZS0wMU04Q001Rk1IVFZCUVBOQVkxN1I1QVZTOC8xZjM3ODhhM2IwYzQ4MzgxNjBmMmQ1ZDRiMmJkOWFkMzM3NDFhZmVhYmFhYzdlYjE4M2M4NzM1OWE1NjUwOTFmIiwiaSI6MTc5NjIxNzcyNSwiZSI6MTc5NjIxNzc4NX0.cQhUVQ1igTthNAKglDv3aSFePEk1DxX1RfiqDkKqN5U") format("truetype");
+  src: url("./assets/LFN3QLXR.ttf") format("truetype");
   font-display: swap;
 }
 .mh-card {
@@ -6705,20 +6705,26 @@ body {
 }
 .mh-durus-chips {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
+  overflow-x: auto;
   gap: 6px;
   margin-bottom: 12px;
+  padding-bottom: 4px;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
 }
 .mh-durus-chip {
+  flex: 0 0 auto;
   font-family: "Cairo", sans-serif;
   font-size: 12px;
   font-weight: 700;
-  padding: 6px 11px;
+  padding: 6px 10px;
   border-radius: 999px;
   border: 1.5px solid var(--mh-gold);
   background: var(--mh-cream);
   color: var(--mh-ink);
   cursor: pointer;
+  white-space: nowrap;
 }
 .mh-durus-chip[aria-pressed=true] {
   background: var(--mh-green);
