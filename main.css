@@ -5172,7 +5172,8 @@ body {
   inset-inline: 0;
   z-index: 70;
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
   background: var(--mh-band);
   border-top: 1px solid rgb(244 236 223 / 0.18);
   padding-bottom: env(safe-area-inset-bottom, 0px);
@@ -5182,22 +5183,24 @@ body {
   flex-direction: column;
   align-items: center;
   gap: 2px;
-  padding: 8px 4px 7px;
+  padding: 8px 2px 7px;
   color: var(--mh-cream);
   text-decoration: none;
+  min-width: 0;
 }
 .mh-tabbar a[aria-current=page] {
   background: var(--mh-cream);
   color: var(--mh-ink);
 }
 .mh-tab-ic {
-  font-size: 17px;
+  font-size: 16px;
   line-height: 1.2;
 }
 .mh-tab-t {
   font-family: "Cairo", sans-serif;
   font-weight: 700;
-  font-size: 10.5px;
+  font-size: 10px;
+  white-space: nowrap;
 }
 .mh-card {
   padding-bottom: 74px;
