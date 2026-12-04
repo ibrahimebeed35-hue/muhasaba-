@@ -1,9 +1,11 @@
-const CACHE = 'muhasaba-v29';
+const CACHE = 'muhasaba-v30';
 const ASSETS = [
  "./",
  "./index.html",
  "./main.css",
  "./main.js",
+ "./podcast.css",
+ "./podcast.js",
  "./manifest.json",
  "./icon-192.png",
  "./icon-512.png",
