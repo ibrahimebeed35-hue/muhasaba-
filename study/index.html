@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4ecdc">
+<title>مذاكرتي</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icon-192.png">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">مذاكرتي</div>
+  <div class="count" id="countdown"></div>
+</header>
+<main id="view"></main>
+<nav class="tabbar">
+  <button data-tab="today"><span>🌤</span>النهاردة</button>
+  <button data-tab="subjects"><span>📚</span>المواد</button>
+  <button data-tab="cards"><span>🃏</span>الكروت</button>
+  <button data-tab="plan"><span>🗓</span>الخطة</button>
+  <button data-tab="stats"><span>📊</span>إحصائيات</button>
+</nav>
+
+<div class="sheet hidden" id="timerSheet">
+  <div class="sheet-body timer-body">
+    <div class="timer-subject" id="timerSubject">مذاكرة</div>
+    <div class="chips" id="timerChips">
+      <button data-min="15">١٥ دقيقة</button>
+      <button data-min="25">٢٥ دقيقة</button>
+      <button data-min="45">٤٥ دقيقة</button>
+    </div>
+    <div class="ring-wrap">
+      <svg viewBox="0 0 120 120" aria-hidden="true">
+        <circle class="ring-bg" cx="60" cy="60" r="52"></circle>
+        <circle class="ring-fg" id="ringFg" cx="60" cy="60" r="52"></circle>
+      </svg>
+      <div class="timer-time" id="timerTime">٢٥:٠٠</div>
+    </div>
+    <div class="timer-mode" id="timerMode">وقت المذاكرة</div>
+    <div class="row">
+      <button class="btn primary" id="timerToggle">ابدأ</button>
+      <button class="btn ghost" id="timerClose">إغلاق</button>
+    </div>
+    <div class="timer-count" id="timerCount"></div>
+  </div>
+</div>
+
+<div class="sheet hidden" id="editorSheet"></div>
+<div class="toast" id="toast"></div>
+<script src="./app.js"></script>
+</body>
+</html>
