@@ -460,7 +460,8 @@ function renderStats() {
       '<button class="btn ghost small" data-act="reset">تصفير</button>' +
     '</div>' +
     '<input type="file" id="importFile" accept="application/json" class="hidden">' +
-    '<p class="muted center" style="margin-top:18px">البيانات محفوظة على جهازك بس.</p>';
+    '<p class="muted center" style="margin-top:18px">البيانات محفوظة على جهازك بس.</p>' +
+    '<p class="muted center" style="margin-top:6px">عشان تحطي التطبيق على الشاشة الرئيسية: من قايمة كروم اختاري «إضافة إلى الشاشة الرئيسية».</p>';
 }
 
 /* ---------------- toast ---------------- */
