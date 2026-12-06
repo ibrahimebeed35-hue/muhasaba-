@@ -215,6 +215,9 @@ textarea:focus, input:focus, select:focus { border-color: var(--terra-soft); }
 
 /* cards */
 .flash {
+  width: 100%;
+  font-family: inherit;
+  color: var(--ink);
   background: linear-gradient(160deg, #fffdf7, #fbf1dd);
   border: 1px solid var(--line);
   border-radius: 20px;

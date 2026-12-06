@@ -1,4 +1,4 @@
-const CACHE = 'mudakirati-v4';
+const CACHE = 'mudakirati-v5';
 const ASSETS = ['./', './index.html', './styles.css', './app.js', './manifest.webmanifest', './icon-192.png', './icon-512.png', './fonts/cairo-regular.ttf', './fonts/aref-ruqaa-bold.ttf'];
 
 self.addEventListener('install', (e) => {

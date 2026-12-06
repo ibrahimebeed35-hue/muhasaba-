@@ -340,13 +340,13 @@ function renderCards() {
   var card = due[0];
   if (card) {
     var s = subjectById(card.subjectId);
-    cardHtml = '<article class="flash" data-act="flip-card">' +
+    cardHtml = '<button type="button" class="flash" data-act="flip-card">' +
       '<div class="flash-sub">' + esc(s ? s.name : '') + '</div>' +
       '<div class="flash-q">' + esc(card.q) + '</div>' +
       (ui.cardShown
         ? '<div class="flash-a">' + esc(card.a) + '</div>'
         : '<div class="flash-hint">دوسي على الكارت تشوفي الإجابة</div>') +
-      '</article>' +
+      '</button>' +
       (ui.cardShown
         ? '<div class="row"><button class="btn primary" data-act="card-good">عرفت</button>' +
           '<button class="btn ghost" data-act="card-hard">صعّب</button></div>'
