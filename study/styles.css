@@ -305,7 +305,7 @@ textarea:focus, input:focus, select:focus { border-color: var(--terra-soft); }
 .ring-fg { fill: none; stroke: var(--terra); stroke-width: 8; stroke-linecap: round; transition: stroke-dashoffset 0.25s linear; }
 .timer-time {
   position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
-  font-size: 42px; font-weight: 700; letter-spacing: 1px; direction: ltr;
+  font-size: 42px; font-weight: 700; letter-spacing: 1px; direction: ltr; unicode-bidi: isolate; font-variant-numeric: tabular-nums;
 }
 .timer-mode { color: var(--ink-soft); font-size: 14px; margin-top: 4px; }
 .timer-count { margin-top: 14px; font-size: 13px; color: var(--ink-soft); }

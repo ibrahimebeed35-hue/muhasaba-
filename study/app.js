@@ -495,7 +495,7 @@ function closeTimer() {
 function renderTimer() {
   var mins = Math.floor(T.remainingMs / 60000);
   var secs = Math.floor((T.remainingMs % 60000) / 1000);
-  document.getElementById('timerTime').textContent = num(mins) + ':' + num(String(secs).padStart(2, '0'));
+  document.getElementById('timerTime').textContent = String(mins).padStart(2, '0') + ':' + String(secs).padStart(2, '0');
   document.getElementById('timerMode').textContent = T.mode === 'focus' ? 'وقت المذاكرة' : 'استراحة قصيرة';
   document.getElementById('timerToggle').textContent = T.running ? 'إيقاف مؤقت' : (T.remainingMs === T.totalMs ? 'ابدأ' : 'كمّلي');
   var C = 2 * Math.PI * 52;
