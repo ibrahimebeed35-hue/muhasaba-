@@ -33,10 +33,10 @@ body {
   color: var(--ink);
   background-color: var(--kraft);
   background-image:
-    radial-gradient(rgba(74, 52, 35, 0.13) 0.5px, transparent 0.6px),
-    radial-gradient(rgba(255, 250, 238, 0.18) 0.5px, transparent 0.6px);
-  background-size: 5px 5px, 5px 5px;
-  background-position: 0 0, 2.5px 2.5px;
+    radial-gradient(rgba(74, 52, 35, 0.10) 0.6px, transparent 0.7px),
+    radial-gradient(rgba(255, 250, 238, 0.16) 0.6px, transparent 0.7px);
+  background-size: 6px 6px, 6px 6px;
+  background-position: 0 0, 3px 3px;
   min-height: 100vh;
   padding-bottom: calc(96px + env(safe-area-inset-bottom));
 }
@@ -96,7 +96,7 @@ body {
 }
 .what { font-size: 17px; margin: 4px 0 12px; color: rgba(36, 26, 18, 0.88); }
 
-.rule { height: 3px; background: rgba(36, 26, 18, 0.13); border-radius: 99px; overflow: hidden; }
+.rule { height: 3px; background: rgba(36, 26, 18, 0.17); border-radius: 99px; overflow: hidden; }
 .rule i { display: block; height: 100%; background: var(--brown); border-radius: 99px; }
 
 .meta { font-size: 13.5px; color: rgba(36, 26, 18, 0.62); margin: 8px 0 12px; }
@@ -356,8 +356,10 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-family: "Aref Ruqaa", serif;
-  font-size: 44px;
+  font-family: "Cairo", "Segoe UI", sans-serif;
+  font-size: 46px;
+  font-weight: 700;
+  letter-spacing: 1px;
   direction: ltr;
   unicode-bidi: isolate;
   font-variant-numeric: tabular-nums;
@@ -377,7 +379,7 @@ body {
   color: var(--brown);
   cursor: pointer;
 }
-.btn.primary { background: var(--cream); font-weight: 700; box-shadow: 0 1px 0 rgba(74, 52, 35, 0.22); }
+.btn.primary { background: var(--brown); color: var(--cream); border-color: var(--brown); font-weight: 700; box-shadow: 0 1px 0 rgba(36, 26, 18, 0.25); }
 .btn.small { font-size: 15px; padding: 7px 14px; }
 
 .edit-list { list-style: none; padding: 0; margin: 0 0 12px; }

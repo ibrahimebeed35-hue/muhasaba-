@@ -448,7 +448,7 @@ function renderStats() {
       '<div class="fig"><b>' + num(streakCount()) + '</b><span>يوم استمرارية</span></div>' +
     '</div>' +
     head('آخر ٧ أيام') +
-    '<div class="chart">' + bars + '</div>' +
+    (totalWeek > 0 ? '<div class="chart">' + bars + '</div>' : '<p class="daynote">لسه مفيش مذاكرة مسجلة الأسبوع ده</p>') +
     head('نسبة كل مادة') +
     '<ul class="per">' + per + '</ul>' +
     head('تذكيرات') +
