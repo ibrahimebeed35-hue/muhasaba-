@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#f4ecdc">
+<meta name="theme-color" content="#c7a87a">
 <title>مذاكرتي</title>
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="apple-touch-icon" href="./icon-192.png">
@@ -11,10 +11,14 @@
 </head>
 <body>
 <header class="top">
-  <div class="brand">مذاكرتي</div>
-  <div class="count" id="countdown"></div>
+  <div class="eyebrow">دفتر المذاكرة</div>
+  <h1 class="name">شمس</h1>
+  <svg class="scrawl" viewBox="0 0 160 10" aria-hidden="true"><path d="M3 7C26 2 48 9 72 5S124 2 157 6"/></svg>
+  <div class="today-line" id="todayline"></div>
 </header>
+
 <main id="view"></main>
+
 <nav class="tabbar">
   <button data-tab="today"><span>🌤</span>النهاردة</button>
   <button data-tab="subjects"><span>📚</span>المواد</button>
@@ -36,7 +40,7 @@
         <circle class="ring-bg" cx="60" cy="60" r="52"></circle>
         <circle class="ring-fg" id="ringFg" cx="60" cy="60" r="52"></circle>
       </svg>
-      <div class="timer-time" id="timerTime">٢٥:٠٠</div>
+      <div class="timer-time" id="timerTime">25:00</div>
     </div>
     <div class="timer-mode" id="timerMode">وقت المذاكرة</div>
     <div class="row">

@@ -234,14 +234,17 @@ function render() {
 
 function updateHeader() {
   var today = isoDate();
-  var el = document.getElementById('countdown');
+  var el = document.getElementById('todayline');
   if (!el) return;
   var upcoming = state.subjects
     .filter(function (s) { return s.exam && diffDays(today, s.exam) >= 0; })
     .sort(function (a, b) { return a.exam.localeCompare(b.exam); })[0];
-  if (!upcoming) { el.textContent = ''; return; }
-  var d = diffDays(today, upcoming.exam);
-  el.textContent = d === 0 ? 'امتحان النهاردة' : 'فاضل ' + num(d) + ' يوم على أول امتحان';
+  var parts = [arDate(today, { weekday: 'long', day: 'numeric', month: 'long' })];
+  if (upcoming) {
+    var d = diffDays(today, upcoming.exam);
+    parts.push(d === 0 ? 'امتحان النهاردة' : 'فاضل ' + num(d) + ' يوم على أول امتحان');
+  }
+  el.textContent = parts.join(' ✦ ');
 }
 
 function streakHtml() {
@@ -254,6 +257,10 @@ function streakHtml() {
   return out;
 }
 
+function head(t) {
+  return '<section class="head"><span class="orn">✦</span><h2>' + esc(t) + '</h2><span class="orn">✦</span></section>';
+}
+
 function renderToday() {
   var today = isoDate();
   var entries = todayEntries();
@@ -261,7 +268,7 @@ function renderToday() {
   var count = sessionsOn(today).length;
   var log = state.logs[today] || {};
 
-  var cardsHtml = entries.map(function (e) {
+  var items = entries.map(function (e) {
     var s = subjectById(e.subjectId);
     if (!s) return '';
     var p = progress(s);
@@ -269,42 +276,40 @@ function renderToday() {
       var c = s.chapters.filter(function (x) { return x.id === id; })[0];
       return c ? c.name : '';
     }).filter(Boolean);
-    var desc = e.kind === 'review'
+    var what = e.kind === 'review'
       ? 'مراجعة قبل امتحان ' + (s.exam ? arDate(s.exam, { day: 'numeric', month: 'long' }) : '')
       : (names.length ? names.join(' • ') : 'كمّلي اللي ناقص');
     var gap = s.exam ? diffDays(today, s.exam) : null;
-    return '' +
-      '<article class="task">' +
-        '<div class="task-top"><h3>' + esc(s.name) + '</h3>' +
-          '<span class="tag ' + (e.kind === 'review' ? 'tag-review' : '') + '">' + (e.kind === 'review' ? 'مراجعة' : 'مذاكرة') + '</span></div>' +
-        '<p class="task-desc">' + esc(desc) + '</p>' +
-        '<div class="bar"><i style="width:' + p.pct + '%"></i></div>' +
-        '<div class="task-foot muted">' + num(p.done) + ' من ' + num(p.total) +
-          (gap !== null ? ' • الامتحان بعد ' + num(gap) + ' يوم' : '') + '</div>' +
-        '<div class="row">' +
-          '<button class="btn primary" data-act="start" data-subject="' + s.id + '">ابدأ</button>' +
-          '<button class="btn ghost" data-act="done-task" data-subject="' + s.id + '">خلصت المهمة</button>' +
-        '</div>' +
-      '</article>';
+    return '<li class="task">' +
+      '<div class="line"><h3>' + esc(s.name) + '</h3>' +
+        (e.kind === 'review' ? '<span class="kind">مراجعة</span>' : '') + '</div>' +
+      '<p class="what">' + esc(what) + '</p>' +
+      '<div class="rule"><i style="width:' + p.pct + '%"></i></div>' +
+      '<p class="meta">' + num(p.done) + ' من ' + num(p.total) +
+        (gap !== null ? ' · الامتحان بعد ' + num(gap) + ' يوم' : '') + '</p>' +
+      '<div class="acts">' +
+        '<button class="lnk go" data-act="start" data-subject="' + s.id + '">ابدأ</button>' +
+        '<button class="lnk" data-act="done-task" data-subject="' + s.id + '">خلصت</button>' +
+      '</div>' +
+    '</li>';
   }).join('');
 
   view().innerHTML = '' +
-    '<section class="hero">' +
-      '<div class="hero-date">' + esc(arDate(today)) + '</div>' +
-      '<div class="hero-line">' + num(entries.length) + ' مواد • ' + num(count) + ' فترة مذاكرة • ' + num(mins) + ' دقيقة</div>' +
-    '</section>' +
-    '<h2 class="section">مهام النهاردة</h2>' +
-    (cardsHtml || '<p class="empty">مفيش مهام. روحي «الخطة» وحددي تواريخ الامتحانات.</p>') +
-    '<h2 class="section">سجل اليوم</h2>' +
-    '<label class="field"><span>اللي خلصته النهاردة</span><textarea id="logDone" rows="3" placeholder="اكتبي هنا">' + esc(log.done || '') + '</textarea></label>' +
-    '<label class="field"><span>خطة بكرة</span><textarea id="logTomorrow" rows="3" placeholder="اكتبي هنا">' + esc(log.tomorrow || '') + '</textarea></label>' +
-    '<h2 class="section">الاستمرارية</h2>' +
+    head('مهام النهاردة') +
+    (items ? '<ul class="tasks">' + items + '</ul>' : '<p class="empty">مفيش مهام. روحي «الخطة» وحددي تواريخ الامتحانات.</p>') +
+    '<p class="daynote">' + num(count) + ' فترة مذاكرة · ' + num(mins) + ' دقيقة النهاردة</p>' +
+    head('سجل اليوم') +
+    '<div class="diary">' +
+      '<label><span>اللي خلصته</span><textarea id="logDone" rows="3">' + esc(log.done || '') + '</textarea></label>' +
+      '<label><span>خطة بكرة</span><textarea id="logTomorrow" rows="3">' + esc(log.tomorrow || '') + '</textarea></label>' +
+    '</div>' +
+    head('الاستمرارية') +
     '<div class="streak">' + streakHtml() + '</div>' +
-    '<p class="muted center" style="margin-top:8px">' + num(streakCount()) + ' يوم ورا بعض</p>';
+    '<p class="streak-note">' + num(streakCount()) + ' يوم ورا بعض</p>';
 }
 
 function renderSubjects() {
-  var html = state.subjects.map(function (s) {
+  var items = state.subjects.map(function (s) {
     var p = progress(s);
     var open = ui.openSubject === s.id;
     var rows = s.chapters.map(function (c) {
@@ -314,20 +319,23 @@ function renderSubjects() {
         '<button class="rev ' + (c.status === 'review' ? 'on' : '') + '" data-act="review-chap" data-subject="' + s.id + '" data-chap="' + c.id + '">مراجعة</button>' +
         '</li>';
     }).join('');
-    return '<article class="subject">' +
+    return '<li class="subject">' +
       '<button class="subject-head" data-act="toggle-subject" data-subject="' + s.id + '">' +
-        '<div><h3>' + esc(s.name) + '</h3>' +
-        '<span class="muted">' + (s.exam ? 'امتحان ' + esc(arDate(s.exam, { day: 'numeric', month: 'long' })) : 'من غير تاريخ') + '</span></div>' +
-        '<div class="pct">' + num(p.pct) + '٪</div>' +
+        '<span class="sname">' + esc(s.name) + '</span>' +
+        '<span class="spct">' + num(p.pct) + '٪</span>' +
       '</button>' +
-      '<div class="bar"><i style="width:' + p.pct + '%"></i></div>' +
-      (open ? '<ul class="chaps">' + rows + '</ul>' +
-        '<div class="row"><button class="btn ghost small" data-act="edit-subject" data-subject="' + s.id + '">تعديل المادة</button></div>' : '') +
-      '</article>';
+      '<div class="rule"><i style="width:' + p.pct + '%"></i></div>' +
+      '<div class="sexam">' + (s.exam ? 'امتحان ' + esc(arDate(s.exam, { day: 'numeric', month: 'long' })) : 'من غير تاريخ') + '</div>' +
+      (open
+        ? '<ul class="chaps">' + rows + '</ul>' +
+          '<div class="acts"><button class="lnk" data-act="edit-subject" data-subject="' + s.id + '">تعديل المادة</button></div>'
+        : '') +
+      '</li>';
   }).join('');
 
-  view().innerHTML = '<h2 class="section">المواد (' + num(state.subjects.length) + ')</h2>' + html +
-    '<div class="row"><button class="btn ghost" data-act="add-subject">+ مادة جديدة</button></div>';
+  view().innerHTML = head('المواد · ' + num(state.subjects.length)) +
+    '<ul class="subjects">' + items + '</ul>' +
+    '<div class="acts center"><button class="lnk" data-act="add-subject">+ مادة جديدة</button></div>';
 }
 
 function renderCards() {
@@ -336,35 +344,38 @@ function renderCards() {
   var opts = state.subjects.map(function (s) {
     return '<option value="' + s.id + '">' + esc(s.name) + '</option>';
   }).join('');
+
   var cardHtml = '';
   var card = due[0];
   if (card) {
     var s = subjectById(card.subjectId);
     cardHtml = '<button type="button" class="flash" data-act="flip-card">' +
-      '<div class="flash-sub">' + esc(s ? s.name : '') + '</div>' +
-      '<div class="flash-q">' + esc(card.q) + '</div>' +
+      '<span class="flash-sub">' + esc(s ? s.name : '') + '</span>' +
+      '<span class="flash-q">' + esc(card.q) + '</span>' +
       (ui.cardShown
-        ? '<div class="flash-a">' + esc(card.a) + '</div>'
-        : '<div class="flash-hint">دوسي على الكارت تشوفي الإجابة</div>') +
+        ? '<span class="flash-a">' + esc(card.a) + '</span>'
+        : '<span class="flash-hint">دوسي على الكارت</span>') +
       '</button>' +
       (ui.cardShown
-        ? '<div class="row"><button class="btn primary" data-act="card-good">عرفت</button>' +
-          '<button class="btn ghost" data-act="card-hard">صعّب</button></div>'
+        ? '<div class="acts center" style="margin-top:16px">' +
+            '<button class="lnk go" data-act="card-good">عرفت</button>' +
+            '<button class="lnk" data-act="card-hard">صعّب</button>' +
+          '</div>'
         : '');
   }
 
   view().innerHTML = '' +
-    '<h2 class="section">كروت المراجعة</h2>' +
-    '<p class="muted">' + (due.length ? num(due.length) + ' كارت مستني المراجعة' : 'مفيش كروت مستحقة النهاردة') + '</p>' +
+    head('كروت المراجعة') +
+    '<p class="daynote">' + (due.length ? num(due.length) + ' كارت مستني المراجعة' : 'مفيش كروت مستحقة النهاردة') + '</p>' +
     cardHtml +
-    '<h2 class="section">إضافة كارت</h2>' +
-    '<div class="panel">' +
-      '<label class="field"><span>المادة</span><select id="cardSubject">' + opts + '</select></label>' +
-      '<label class="field"><span>السؤال</span><textarea id="cardQ" rows="2"></textarea></label>' +
-      '<label class="field"><span>الإجابة</span><textarea id="cardA" rows="2"></textarea></label>' +
-      '<button class="btn primary" data-act="add-card">أضف الكارت</button>' +
+    head('كارت جديد') +
+    '<div class="diary">' +
+      '<label><span>المادة</span><select id="cardSubject">' + opts + '</select></label>' +
+      '<label><span>السؤال</span><textarea id="cardQ" rows="2"></textarea></label>' +
+      '<label><span>الإجابة</span><textarea id="cardA" rows="2"></textarea></label>' +
     '</div>' +
-    '<p class="muted center" style="margin-top:14px">' + num(state.cards.length) + ' كارت في التطبيق</p>';
+    '<div class="acts center"><button class="lnk go" data-act="add-card">أضف الكارت</button></div>' +
+    '<p class="daynote">' + num(state.cards.length) + ' كارت في التطبيق</p>';
 }
 
 function renderPlan() {
@@ -382,8 +393,7 @@ function renderPlan() {
         (e.kind === 'review' ? 'مراجعة' : esc(names.join('، '))) + '</span></li>';
     }).join('');
     return '<article class="day ' + (d === today ? 'today' : '') + '">' +
-      '<div class="day-head"><span>' + esc(arDate(d, { weekday: 'long', day: 'numeric', month: 'short' })) + '</span>' +
-      (d === today ? '<span class="tag">النهاردة</span>' : '') + '</div>' +
+      '<div class="day-head">' + esc(arDate(d, { weekday: 'long', day: 'numeric', month: 'short' })) + '</div>' +
       '<ul>' + items + '</ul></article>';
   }).join('');
 
@@ -393,10 +403,10 @@ function renderPlan() {
   }).join('');
 
   view().innerHTML = '' +
-    '<h2 class="section">تواريخ الامتحانات</h2>' +
+    head('تواريخ الامتحانات') +
     '<ul class="exams">' + examRows + '</ul>' +
-    '<div class="row"><button class="btn primary" data-act="regen">اعملي خطة من الأول</button></div>' +
-    '<h2 class="section">الخطة الجاية</h2>' +
+    '<div class="acts center"><button class="lnk go" data-act="regen">اعملي خطة من الأول</button></div>' +
+    head('الخطة الجاية') +
     (dayHtml || '<p class="empty">حددي تواريخ الامتحانات الأول.</p>');
 }
 
@@ -425,43 +435,42 @@ function renderStats() {
 
   var per = state.subjects.map(function (s) {
     var p = progress(s);
-    return '<li><span>' + esc(s.name) + '</span><div class="bar small"><i style="width:' + p.pct + '%"></i></div><b>' + num(p.pct) + '٪</b></li>';
+    return '<li><span>' + esc(s.name) + '</span><div class="rule"><i style="width:' + p.pct + '%"></i></div><b>' + num(p.pct) + '٪</b></li>';
   }).join('');
 
   var hours = num(Math.round((totalWeek / 60) * 10) / 10);
 
   view().innerHTML = '' +
-    '<h2 class="section">إحصائيات</h2>' +
-    '<div class="stat-grid">' +
-      '<div class="stat"><b>' + hours + '</b><span>ساعة الأسبوع</span></div>' +
-      '<div class="stat"><b>' + num(pctAll) + '٪</b><span>المنهج اللي خلص</span></div>' +
-      '<div class="stat"><b>' + num(sessionsOn(today).length) + '</b><span>فترات النهاردة</span></div>' +
-      '<div class="stat"><b>' + num(streakCount()) + '</b><span>يوم استمرارية</span></div>' +
+    head('إحصائيات') +
+    '<div class="figures">' +
+      '<div class="fig"><b>' + hours + '</b><span>ساعة الأسبوع</span></div>' +
+      '<div class="fig"><b>' + num(pctAll) + '٪</b><span>المنهج خلص</span></div>' +
+      '<div class="fig"><b>' + num(streakCount()) + '</b><span>يوم استمرارية</span></div>' +
     '</div>' +
-    '<h2 class="section">مذاكرة آخر ٧ أيام</h2>' +
+    head('آخر ٧ أيام') +
     '<div class="chart">' + bars + '</div>' +
-    '<h2 class="section">نسبة كل مادة</h2>' +
+    head('نسبة كل مادة') +
     '<ul class="per">' + per + '</ul>' +
-    '<h2 class="section">تذكيرات</h2>' +
-    '<div class="panel">' +
-      '<label class="field"><span>ميعاد تذكير المذاكرة</span><input type="time" id="studyTime" value="' + (state.settings.studyTime || '18:00') + '"></label>' +
-      '<label class="field"><span>تنبيه قبل الامتحان بـ</span><select id="examAlertDays">' +
+    head('تذكيرات') +
+    '<div class="diary">' +
+      '<label><span>ميعاد تذكير المذاكرة</span><input type="time" id="studyTime" value="' + (state.settings.studyTime || '18:00') + '"></label>' +
+      '<label><span>تنبيه قبل الامتحان بـ</span><select id="examAlertDays">' +
         [1, 2, 3, 5, 7].map(function (n) {
           return '<option value="' + n + '"' + (Number(state.settings.examAlertDays) === n ? ' selected' : '') + '>' + num(n) + ' يوم</option>';
         }).join('') +
       '</select></label>' +
-      '<button class="btn ghost" data-act="notify">فعّل الإشعارات</button>' +
-      '<p class="muted" style="margin:8px 0 0">الإشعار بيظهر والتطبيق مفتوح في الخلفية.</p>' +
     '</div>' +
-    '<h2 class="section">نسخة احتياطية</h2>' +
-    '<div class="row">' +
-      '<button class="btn ghost small" data-act="export">نزّلي نسخة</button>' +
-      '<button class="btn ghost small" data-act="import">استرجاع نسخة</button>' +
-      '<button class="btn ghost small" data-act="reset">تصفير</button>' +
+    '<div class="acts center"><button class="lnk" data-act="notify">فعّل الإشعارات</button></div>' +
+    '<p class="daynote">الإشعار بيظهر والتطبيق مفتوح.</p>' +
+    head('نسخة احتياطية') +
+    '<div class="acts center">' +
+      '<button class="lnk" data-act="export">نزّلي نسخة</button>' +
+      '<button class="lnk" data-act="import">استرجاع</button>' +
+      '<button class="lnk" data-act="reset">تصفير</button>' +
     '</div>' +
     '<input type="file" id="importFile" accept="application/json" class="hidden">' +
-    '<p class="muted center" style="margin-top:18px">البيانات محفوظة على جهازك بس.</p>' +
-    '<p class="muted center" style="margin-top:6px">عشان تحطي التطبيق على الشاشة الرئيسية: من قايمة كروم اختاري «إضافة إلى الشاشة الرئيسية».</p>';
+    '<p class="daynote">البيانات محفوظة على جهازك بس.</p>' +
+    '<p class="daynote">عشان تحطي التطبيق على الشاشة الرئيسية: من قايمة كروم اختاري «إضافة إلى الشاشة الرئيسية».</p>';
 }
 
 /* ---------------- toast ---------------- */
